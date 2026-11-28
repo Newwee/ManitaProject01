@@ -11,7 +11,7 @@ export default function Santa3DExperience({
   speed = 1,
   layers = {},
   photos = [],
-  musicTrack = 'auto',
+  musicTrack = 'none',
   tapeModel = 'vinyl',
   isRecipient = false
 }) {

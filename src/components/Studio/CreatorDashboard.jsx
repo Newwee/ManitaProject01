@@ -111,7 +111,7 @@ export default function CreatorDashboard({
   };
 
   const renderMusicSelector = () => {
-    const activeMusic = config.selectedMusic || 'auto';
+    const activeMusic = config.selectedMusic || 'none';
     return (
       <div className="pt-4 border-t border-stone-200 dark:border-stone-700 mt-4">
         <label className="block text-xs font-bold text-stone-800 dark:text-stone-200 mb-1 flex items-center gap-1.5">

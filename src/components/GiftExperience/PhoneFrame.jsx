@@ -42,7 +42,7 @@ export default function PhoneFrame({
   onUpdateDecorations,
   onAddDecoration,
   tapeModel = 'vinyl',
-  selectedMusic = 'auto',
+  selectedMusic = 'none',
   isMusicPlaying = false,
   onToggleMusic,
   isEditable = false,

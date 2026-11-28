@@ -11,7 +11,7 @@ export default function MusicPlayerCard({
   onClose,
   themeKey = 'scrapbook',
   presetCategory = 'chat_scratch',
-  selectedMusic = 'auto',
+  selectedMusic = 'none',
   isMusicPlaying = false,
   onToggleMusic,
   isDarkMode = false

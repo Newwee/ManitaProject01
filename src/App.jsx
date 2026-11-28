@@ -119,7 +119,7 @@ function AppContent({ preferences, setPreferences }) {
     cameraModel: 'classic',
     tapeModel: 'vinyl',
     sealButtonModel: 'wax',
-    selectedMusic: 'auto'
+    selectedMusic: 'none'
   });
 
   const [appMode, setAppMode] = useState('preview'); // 'preview' | 'builder' (Mobile view mode)
@@ -304,7 +304,7 @@ function AppContent({ preferences, setPreferences }) {
         stopMusic();
         setIsMusicPlaying(false);
       } else {
-        startMusic(config.theme, category, config.selectedMusic || 'auto');
+        startMusic(config.theme, category, config.selectedMusic || 'none');
       }
     }
   }, [config.selectedMusic, config.theme, category]);
@@ -316,7 +316,7 @@ function AppContent({ preferences, setPreferences }) {
         setIsMusicPlaying(state);
       },
       config.presetCategory,
-      config.selectedMusic || 'auto'
+      config.selectedMusic || 'none'
     );
   };
 
@@ -438,7 +438,7 @@ function AppContent({ preferences, setPreferences }) {
           photos={config.photos}
           selectedSticker={config.selectedSticker}
           tapeModel={config.tapeModel || 'vinyl'}
-          selectedMusic={config.selectedMusic || 'auto'}
+          selectedMusic={config.selectedMusic || 'none'}
           coupons={config.coupons}
           isMusicPlaying={isMusicPlaying}
           onToggleMusic={handleToggleMusic}
@@ -472,7 +472,7 @@ function AppContent({ preferences, setPreferences }) {
             showCountdown={config.treeShowCountdown !== undefined ? config.treeShowCountdown : true}
             countdownTitle={config.treeCountdownTitle || ''}
             decorations={config.treeDecorations || {}}
-            musicTrack={config.selectedMusic || 'auto'}
+            musicTrack={config.selectedMusic || 'none'}
             tapeModel={config.tapeModel || 'vinyl'}
             isRecipient={isRecipientOnly}
           />
@@ -521,7 +521,7 @@ function AppContent({ preferences, setPreferences }) {
             photos={config.photos}
             ornamentNotes={config.asciiOrnamentNotes}
             customCharset={config.asciiCharset || ''}
-            musicTrack={config.selectedMusic || 'auto'}
+            musicTrack={config.selectedMusic || 'none'}
             tapeModel={config.tapeModel || 'vinyl'}
             isRecipient={isRecipientOnly}
           />
@@ -548,7 +548,7 @@ function AppContent({ preferences, setPreferences }) {
             speed={config.santaSpeed || 1}
             layers={config.santaLayers || {}}
             photos={config.photos}
-            musicTrack={config.selectedMusic || 'auto'}
+            musicTrack={config.selectedMusic || 'none'}
             tapeModel={config.tapeModel || 'vinyl'}
             isRecipient={isRecipientOnly}
           />
@@ -748,7 +748,7 @@ function AppContent({ preferences, setPreferences }) {
               onSelectStage={(idx) => setCurrentStage(idx)}
               decorations={(config.decorations || []).filter((d) => !d.src?.includes('/btn_'))}
               tapeModel={config.tapeModel || 'vinyl'}
-              selectedMusic={config.selectedMusic || 'auto'}
+              selectedMusic={config.selectedMusic || 'none'}
               isMusicPlaying={isMusicPlaying}
               onToggleMusic={handleToggleMusic}
               isEditable={false}
@@ -784,7 +784,7 @@ function AppContent({ preferences, setPreferences }) {
                     onSelectStage={(idx) => setCurrentStage(idx)}
                     decorations={(config.decorations || []).filter((d) => !d.src?.includes('/btn_'))}
                     tapeModel={config.tapeModel || 'vinyl'}
-                    selectedMusic={config.selectedMusic || 'auto'}
+                    selectedMusic={config.selectedMusic || 'none'}
                     isMusicPlaying={isMusicPlaying}
                     onToggleMusic={handleToggleMusic}
                     onUpdateDecorations={(decs, flush = true) => {
@@ -975,7 +975,7 @@ function AppContent({ preferences, setPreferences }) {
                     onSelectStage={(idx) => setCurrentStage(idx)}
                     decorations={(config.decorations || []).filter((d) => !d.src?.includes('/btn_'))}
                     tapeModel={config.tapeModel || 'vinyl'}
-                    selectedMusic={config.selectedMusic || 'auto'}
+                    selectedMusic={config.selectedMusic || 'none'}
                     isMusicPlaying={isMusicPlaying}
                     onToggleMusic={handleToggleMusic}
                     onUpdateDecorations={(decs, flush = true) => {

@@ -102,7 +102,7 @@ export function isAudioPlaying() {
   return isMusicPlaying;
 }
 
-export function toggleMusic(themeKey = 'scrapbook', onStateChange, presetCategory = 'chat_scratch', selectedMusic = 'auto') {
+export function toggleMusic(themeKey = 'scrapbook', onStateChange, presetCategory = 'chat_scratch', selectedMusic = 'none') {
   if (isMusicPlaying) {
     stopMusic();
     if (onStateChange) onStateChange(false);
@@ -119,7 +119,7 @@ export function toggleMusic(themeKey = 'scrapbook', onStateChange, presetCategor
   }
 }
 
-export function startMusic(themeKey = 'scrapbook', presetCategory = 'chat_scratch', selectedMusic = 'auto') {
+export function startMusic(themeKey = 'scrapbook', presetCategory = 'chat_scratch', selectedMusic = 'none') {
   stopMusic();
   if (externalStopper) {
     try {

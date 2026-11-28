@@ -300,7 +300,7 @@ export const MUSIC_TRACKS = [
     title: 'อัตโนมัติตามธีม / Preset',
     artist: 'MANITA Smart Audio',
     src: '',
-    badge: 'ค่าเริ่มต้น'
+    badge: 'Auto'
   },
   {
     id: 'last_christmas',
@@ -328,6 +328,6 @@ export const MUSIC_TRACKS = [
     title: 'ปิดเพลงประกอบ (Silent)',
     artist: 'เล่นเฉพาะเอฟเฟกต์เสียง',
     src: '',
-    badge: 'Mute'
+    badge: 'ค่าเริ่มต้น'
   }
 ];

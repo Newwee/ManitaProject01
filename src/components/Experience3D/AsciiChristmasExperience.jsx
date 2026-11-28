@@ -11,7 +11,7 @@ export default function AsciiChristmasExperience({
   photos = [],
   ornamentNotes = [],
   customCharset = '',
-  musicTrack = 'auto',
+  musicTrack = 'none',
   tapeModel = 'vinyl',
   isRecipient = false
 }) {

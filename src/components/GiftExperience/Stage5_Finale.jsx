@@ -11,7 +11,7 @@ export default function Stage5_Finale({
   photos = [],
   selectedSticker = '💖',
   tapeModel = 'vinyl',
-  selectedMusic = 'auto',
+  selectedMusic = 'none',
   coupons = [],
   isMusicPlaying = false,
   onToggleMusic

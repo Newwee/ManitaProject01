@@ -21,7 +21,7 @@ export function stopChristmasAudio() {
   }
 }
 
-export default function ChristmasMusicPlayer({ showUI = true, musicTrack = 'auto', defaultTrack = 'last_christmas', tapeModel = 'vinyl' }) {
+export default function ChristmasMusicPlayer({ showUI = true, musicTrack = 'none', defaultTrack = 'last_christmas', tapeModel = 'vinyl' }) {
   const effectiveId = !musicTrack || musicTrack === 'auto' ? defaultTrack : musicTrack;
   const resolvedTrack = effectiveId === 'none'
     ? null

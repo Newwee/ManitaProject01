@@ -16,7 +16,7 @@ export default function ChristmasTreeExperience({
   showCountdown = true,
   countdownTitle = '',
   decorations = {},
-  musicTrack = 'auto',
+  musicTrack = 'none',
   tapeModel = 'vinyl',
   isRecipient = false
 }) {
