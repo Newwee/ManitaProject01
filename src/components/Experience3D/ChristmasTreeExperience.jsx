@@ -17,6 +17,7 @@ export default function ChristmasTreeExperience({
   countdownTitle = '',
   decorations = {},
   musicTrack = 'auto',
+  tapeModel = 'vinyl',
   isRecipient = false
 }) {
   const containerRef = useRef(null);
@@ -177,7 +178,7 @@ export default function ChristmasTreeExperience({
         />
       )}
 
-      <ChristmasMusicPlayer showUI={true} musicTrack={musicTrack} defaultTrack="last_christmas" />
+      <ChristmasMusicPlayer showUI={true} musicTrack={musicTrack} defaultTrack="last_christmas" tapeModel={tapeModel} />
     </div>
   );
 }

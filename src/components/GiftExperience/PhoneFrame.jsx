@@ -16,7 +16,10 @@ import { THEME_PRESETS } from '../../types/themePresets';
 import { DECORATION_ASSETS } from '../../types/assetManifests';
 
 const DECORATION_CATEGORIES = [
-  { id: 'all', label: 'ทั้งหมด (146)' },
+  { id: 'all', label: 'ทั้งหมด (318)' },
+  { id: 'btn_y2k', label: '🖤 กระดุม Y2K ชมพู-ดำ', pattern: 'กระดุมของตกแต่ง_261128_1' },
+  { id: 'btn_fabric', label: '🧵 กระดุมผ้าลายสก๊อต', pattern: 'กระดุมของตกแต่ง_261128_2' },
+  { id: 'btn_wood', label: '🪵 กระดุมไม้ & วินเทจ', pattern: 'กระดุมของตกแต่ง_261128_3' },
   { id: 'letters', label: '🔤 อักษรวินเทจ A-Z', pattern: '_1_261122_1' },
   { id: 'symbols', label: '🔢 ตัวเลข & สัญลักษณ์', pattern: '_1_261122_2' },
   { id: 'ribbons', label: '🎀 ริบบิ้น & โบว์', pattern: '_1_261122_3' },

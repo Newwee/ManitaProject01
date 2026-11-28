@@ -3,15 +3,18 @@ import { ChevronLeft, ChevronRight, Check, Heart, ImageOff } from 'lucide-react'
 import { playSuccessFanfare } from '../../lib/soundEngine';
 import confetti from 'canvas-confetti';
 import GlareHover from '../UI/GlareHover';
+import { TAPE_ASSETS } from '../../types/assetManifests';
 
 export default function Stage5_Finale({
   voiceCaption = '"ขอบคุณที่เข้ามาเป็นความสุขของเรานะ ♡"',
   photos = [],
   selectedSticker = '💖',
+  tapeModel = 'vinyl',
   coupons = [],
   isMusicPlaying = false,
   onToggleMusic
 }) {
+  const customTape = TAPE_ASSETS.find((t) => t.id === tapeModel || t.src === tapeModel);
   const hasPhotos = photos && photos.length > 0 && photos.some(p => p.url);
   const displayPhotos = hasPhotos ? photos : [];
 
@@ -46,19 +49,40 @@ export default function Stage5_Finale({
 
   return (
     <div className="flex-1 flex flex-col px-1 pb-4 overflow-y-auto space-y-4 select-none">
-      {/* 1. Spinning Vinyl Record & Voice Note Widget */}
       <div className="theme-card p-3 flex items-center gap-3 shadow-md">
-        <div
-          onClick={onToggleMusic}
-          className={`w-12 h-12 rounded-full bg-stone-900 border-2 border-stone-700 flex items-center justify-center shrink-0 cursor-pointer relative shadow-md transition ${
-            isMusicPlaying ? 'vinyl-spinning ring-2 ring-rose-400' : 'hover:scale-105'
-          }`}
-          title="แตะเพื่อเปิด/ปิดเสียงดนตรี"
-        >
-          {/* Vinyl Grooves */}
-          <div className="w-8 h-8 rounded-full border border-stone-800"></div>
-          <div className="w-4 h-4 rounded-full bg-rose-400 border-2 border-white absolute"></div>
-        </div>
+        {customTape ? (
+          <button
+            type="button"
+            onClick={onToggleMusic}
+            className={`w-20 h-14 shrink-0 cursor-pointer relative transition flex items-center justify-center focus:outline-none ${
+              isMusicPlaying ? 'scale-105 drop-shadow-[0_0_8px_rgba(244,63,94,0.45)]' : 'hover:scale-105'
+            }`}
+            title="แตะเพื่อเปิด/ปิดเสียงดนตรี"
+          >
+            <img
+              src={customTape.src}
+              alt={customTape.name}
+              className="w-full h-full object-contain drop-shadow-md pointer-events-none select-none"
+            />
+            {isMusicPlaying && (
+              <span className="absolute -top-1 -right-1 flex h-2.5 w-2.5">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-rose-500" />
+              </span>
+            )}
+          </button>
+        ) : (
+          <div
+            onClick={onToggleMusic}
+            className={`w-12 h-12 rounded-full bg-stone-900 border-2 border-stone-700 flex items-center justify-center shrink-0 cursor-pointer relative shadow-md transition ${
+              isMusicPlaying ? 'vinyl-spinning ring-2 ring-rose-400' : 'hover:scale-105'
+            }`}
+            title="แตะเพื่อเปิด/ปิดเสียงดนตรี"
+          >
+            <div className="w-8 h-8 rounded-full border border-stone-800"></div>
+            <div className="w-4 h-4 rounded-full bg-rose-400 border-2 border-white absolute"></div>
+          </div>
+        )}
 
         <div className="flex-1 min-w-0">
           <div className="flex items-center justify-between">

@@ -3,6 +3,7 @@ import { Camera, Sparkles, ChevronRight, RotateCcw, ImageOff } from 'lucide-reac
 import { playKeyClick, playSuccessFanfare, playTone } from '../../lib/soundEngine';
 import confetti from 'canvas-confetti';
 import GlareHover from '../UI/GlareHover';
+import { CAMERA_ASSETS } from '../../types/assetManifests';
 
 export const FRAME_STYLES = [
   { id: 'square', name: 'สี่เหลี่ยมคลาสสิก', desc: 'กรอบโพลารอยด์ขอบขาว' },
@@ -16,8 +17,10 @@ export const FRAME_STYLES = [
 export default function Stage_Camera({
   photos = [],
   cameraFrameStyle = 'square',
+  cameraModel = 'classic',
   onNextStage
 }) {
+  const customCamera = CAMERA_ASSETS.find((c) => c.id === cameraModel || c.src === cameraModel);
   const [isPrinted, setIsPrinted] = useState(false);
   const [isFlashing, setIsFlashing] = useState(false);
   const [photoIndex, setPhotoIndex] = useState(0);
@@ -152,53 +155,68 @@ export default function Stage_Camera({
         </p>
       </div>
 
-      {/* Instant Camera Device (Matching Image 4) */}
-      <div className="relative w-64 bg-white rounded-3xl shadow-2xl border-2 border-stone-200/90 p-4 pt-3 transition-transform hover:scale-[1.01]">
-        {/* Rainbow color stripe */}
-        <div className="flex h-1.5 w-full rounded-full overflow-hidden mb-3.5 shadow-xs">
-          <div className="flex-1 bg-[#E06D75]"></div>
-          <div className="flex-1 bg-[#E5C07B]"></div>
-          <div className="flex-1 bg-[#E5D780]"></div>
-          <div className="flex-1 bg-[#98C379]"></div>
-        </div>
-
-        {/* Camera Face Layout */}
-        <div className="flex items-center justify-between px-1 mb-3">
-          {/* Viewfinder Square */}
-          <div className="w-10 h-10 rounded-xl bg-stone-800 border-2 border-stone-600 shadow-inner flex items-center justify-center relative overflow-hidden">
-            <div className="w-6 h-6 rounded-lg bg-stone-900 border border-stone-700 flex items-center justify-center">
-              <div className="w-2 h-2 rounded-full bg-blue-400/40" />
-            </div>
+      {customCamera ? (
+        <button
+          type="button"
+          onClick={handleSnap}
+          disabled={isPrinted}
+          className={`relative w-64 h-44 flex flex-col items-center justify-center transition-transform focus:outline-none ${
+            isPrinted ? 'opacity-90 cursor-default scale-95' : 'hover:scale-105 active:scale-95 cursor-pointer'
+          }`}
+        >
+          <img
+            src={customCamera.src}
+            alt={customCamera.name}
+            className="max-w-full max-h-36 object-contain drop-shadow-2xl pointer-events-none select-none"
+          />
+          {!isPrinted && (
+            <span className="mt-1 px-3 py-1 rounded-full bg-rose-500 text-white text-[11px] font-bold shadow-lg border border-white/80 animate-pulse flex items-center gap-1">
+              <Camera className="w-3 h-3" />
+              <span>แตะที่กล้องเพื่อกดถ่าย</span>
+            </span>
+          )}
+        </button>
+      ) : (
+        <div className="relative w-64 bg-white rounded-3xl shadow-2xl border-2 border-stone-200/90 p-4 pt-3 transition-transform hover:scale-[1.01]">
+          <div className="flex h-1.5 w-full rounded-full overflow-hidden mb-3.5 shadow-xs">
+            <div className="flex-1 bg-[#E06D75]"></div>
+            <div className="flex-1 bg-[#E5C07B]"></div>
+            <div className="flex-1 bg-[#E5D780]"></div>
+            <div className="flex-1 bg-[#98C379]"></div>
           </div>
 
-          {/* Large Center Lens */}
-          <div className="w-24 h-24 rounded-full bg-gradient-to-tr from-stone-900 via-stone-800 to-stone-900 border-4 border-stone-700 shadow-2xl flex items-center justify-center relative">
-            <div className="w-16 h-16 rounded-full bg-stone-950 border-2 border-stone-700 flex items-center justify-center relative overflow-hidden">
-              {/* Reflection Highlight */}
-              <div className="absolute top-2 left-3 w-4 h-2 rounded-full bg-white/20 transform -rotate-45" />
-              <div className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center">
-                <div className="w-3.5 h-3.5 rounded-full bg-blue-900/60" />
+          <div className="flex items-center justify-between px-1 mb-3">
+            <div className="w-10 h-10 rounded-xl bg-stone-800 border-2 border-stone-600 shadow-inner flex items-center justify-center relative overflow-hidden">
+              <div className="w-6 h-6 rounded-lg bg-stone-900 border border-stone-700 flex items-center justify-center">
+                <div className="w-2 h-2 rounded-full bg-blue-400/40" />
               </div>
             </div>
+
+            <div className="w-24 h-24 rounded-full bg-gradient-to-tr from-stone-900 via-stone-800 to-stone-900 border-4 border-stone-700 shadow-2xl flex items-center justify-center relative">
+              <div className="w-16 h-16 rounded-full bg-stone-950 border-2 border-stone-700 flex items-center justify-center relative overflow-hidden">
+                <div className="absolute top-2 left-3 w-4 h-2 rounded-full bg-white/20 transform -rotate-45" />
+                <div className="w-8 h-8 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center">
+                  <div className="w-3.5 h-3.5 rounded-full bg-blue-900/60" />
+                </div>
+              </div>
+            </div>
+
+            <button
+              onClick={handleSnap}
+              disabled={isPrinted}
+              className={`w-12 h-12 rounded-full bg-gradient-to-tr from-[#DE5B63] to-[#F28289] text-white font-bold text-xs shadow-lg flex items-center justify-center border-2 border-white active:scale-90 transition ${
+                isPrinted
+                  ? 'opacity-60 cursor-not-allowed scale-95'
+                  : 'hover:scale-105 animate-pulse shadow-rose-300'
+              }`}
+            >
+              <span>กด</span>
+            </button>
           </div>
 
-          {/* Red Shutter Button "กด" */}
-          <button
-            onClick={handleSnap}
-            disabled={isPrinted}
-            className={`w-12 h-12 rounded-full bg-gradient-to-tr from-[#DE5B63] to-[#F28289] text-white font-bold text-xs shadow-lg flex items-center justify-center border-2 border-white active:scale-90 transition ${
-              isPrinted
-                ? 'opacity-60 cursor-not-allowed scale-95'
-                : 'hover:scale-105 animate-pulse shadow-rose-300'
-            }`}
-          >
-            <span>กด</span>
-          </button>
+          <div className="w-48 h-2.5 mx-auto bg-stone-900 rounded-full shadow-inner border border-stone-800" />
         </div>
-
-        {/* Bottom Film Slot */}
-        <div className="w-48 h-2.5 mx-auto bg-stone-900 rounded-full shadow-inner border border-stone-800" />
-      </div>
+      )}
 
       {/* Photo Output Area (Dashed Box in Image 4) */}
       <div className="w-full my-3 min-h-[220px] flex flex-col items-center justify-center">

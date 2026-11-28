@@ -116,6 +116,8 @@ function AppContent({ preferences, setPreferences }) {
       garland: false,
       shooting: true
     },
+    cameraModel: 'classic',
+    tapeModel: 'vinyl',
     selectedMusic: 'auto'
   });
 
@@ -415,6 +417,7 @@ function AppContent({ preferences, setPreferences }) {
           <Stage_Camera
             photos={config.photos}
             cameraFrameStyle={config.cameraFrameStyle || 'square'}
+            cameraModel={config.cameraModel || 'classic'}
             onNextStage={handleNextStage}
           />
         ) : (
@@ -432,6 +435,7 @@ function AppContent({ preferences, setPreferences }) {
           voiceCaption={config.voiceCaption}
           photos={config.photos}
           selectedSticker={config.selectedSticker}
+          tapeModel={config.tapeModel || 'vinyl'}
           coupons={config.coupons}
           isMusicPlaying={isMusicPlaying}
           onToggleMusic={handleToggleMusic}
@@ -466,6 +470,7 @@ function AppContent({ preferences, setPreferences }) {
             countdownTitle={config.treeCountdownTitle || ''}
             decorations={config.treeDecorations || {}}
             musicTrack={config.selectedMusic || 'auto'}
+            tapeModel={config.tapeModel || 'vinyl'}
             isRecipient={isRecipientOnly}
           />
         </React.Suspense>
@@ -514,6 +519,7 @@ function AppContent({ preferences, setPreferences }) {
             ornamentNotes={config.asciiOrnamentNotes}
             customCharset={config.asciiCharset || ''}
             musicTrack={config.selectedMusic || 'auto'}
+            tapeModel={config.tapeModel || 'vinyl'}
             isRecipient={isRecipientOnly}
           />
         </React.Suspense>
@@ -540,6 +546,7 @@ function AppContent({ preferences, setPreferences }) {
             layers={config.santaLayers || {}}
             photos={config.photos}
             musicTrack={config.selectedMusic || 'auto'}
+            tapeModel={config.tapeModel || 'vinyl'}
             isRecipient={isRecipientOnly}
           />
         </React.Suspense>

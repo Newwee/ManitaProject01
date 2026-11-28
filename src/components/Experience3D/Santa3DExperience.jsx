@@ -12,6 +12,7 @@ export default function Santa3DExperience({
   layers = {},
   photos = [],
   musicTrack = 'auto',
+  tapeModel = 'vinyl',
   isRecipient = false
 }) {
   const containerRef = useRef(null);
@@ -125,7 +126,7 @@ export default function Santa3DExperience({
         <span>{isFullscreen ? 'ออกเต็มจอ' : 'เต็มจอ'}</span>
       </button>
 
-      <ChristmasMusicPlayer showUI={true} musicTrack={musicTrack} defaultTrack="all_i_want" />
+      <ChristmasMusicPlayer showUI={true} musicTrack={musicTrack} defaultTrack="all_i_want" tapeModel={tapeModel} />
     </div>
   );
 }

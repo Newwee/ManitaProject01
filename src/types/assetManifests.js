@@ -2318,5 +2318,1390 @@ export const DECORATION_ASSETS = [
     "sourceFile": "LINE_ALBUM_221169_261122_5.jpg",
     "width": 242,
     "height": 184
+  },
+  {
+    "id": "btn_y2k_1",
+    "src": "/assets/decorations/btn_y2k_1.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 194,
+    "height": 188
+  },
+  {
+    "id": "btn_y2k_2",
+    "src": "/assets/decorations/btn_y2k_2.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 171,
+    "height": 178
+  },
+  {
+    "id": "btn_y2k_3",
+    "src": "/assets/decorations/btn_y2k_3.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 178,
+    "height": 177
+  },
+  {
+    "id": "btn_y2k_4",
+    "src": "/assets/decorations/btn_y2k_4.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 178,
+    "height": 180
+  },
+  {
+    "id": "btn_y2k_5",
+    "src": "/assets/decorations/btn_y2k_5.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 179,
+    "height": 171
+  },
+  {
+    "id": "btn_y2k_6",
+    "src": "/assets/decorations/btn_y2k_6.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 174,
+    "height": 220
+  },
+  {
+    "id": "btn_y2k_7",
+    "src": "/assets/decorations/btn_y2k_7.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 173,
+    "height": 167
+  },
+  {
+    "id": "btn_y2k_8",
+    "src": "/assets/decorations/btn_y2k_8.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 180,
+    "height": 220
+  },
+  {
+    "id": "btn_y2k_9",
+    "src": "/assets/decorations/btn_y2k_9.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 166,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_10",
+    "src": "/assets/decorations/btn_y2k_10.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 164,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_11",
+    "src": "/assets/decorations/btn_y2k_11.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 198,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_12",
+    "src": "/assets/decorations/btn_y2k_12.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 169,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_13",
+    "src": "/assets/decorations/btn_y2k_13.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 175,
+    "height": 220
+  },
+  {
+    "id": "btn_y2k_14",
+    "src": "/assets/decorations/btn_y2k_14.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 168,
+    "height": 220
+  },
+  {
+    "id": "btn_y2k_15",
+    "src": "/assets/decorations/btn_y2k_15.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 164,
+    "height": 220
+  },
+  {
+    "id": "btn_y2k_16",
+    "src": "/assets/decorations/btn_y2k_16.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 164,
+    "height": 220
+  },
+  {
+    "id": "btn_y2k_17",
+    "src": "/assets/decorations/btn_y2k_17.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 159,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_18",
+    "src": "/assets/decorations/btn_y2k_18.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 159,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_19",
+    "src": "/assets/decorations/btn_y2k_19.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 157,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_20",
+    "src": "/assets/decorations/btn_y2k_20.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 167,
+    "height": 219
+  },
+  {
+    "id": "btn_y2k_21",
+    "src": "/assets/decorations/btn_y2k_21.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 155,
+    "height": 200
+  },
+  {
+    "id": "btn_y2k_22",
+    "src": "/assets/decorations/btn_y2k_22.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 153,
+    "height": 200
+  },
+  {
+    "id": "btn_y2k_23",
+    "src": "/assets/decorations/btn_y2k_23.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 169,
+    "height": 200
+  },
+  {
+    "id": "btn_y2k_24",
+    "src": "/assets/decorations/btn_y2k_24.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 145,
+    "height": 199
+  },
+  {
+    "id": "btn_y2k_25",
+    "src": "/assets/decorations/btn_y2k_25.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 151,
+    "height": 156
+  },
+  {
+    "id": "btn_y2k_26",
+    "src": "/assets/decorations/btn_y2k_26.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 157,
+    "height": 162
+  },
+  {
+    "id": "btn_y2k_27",
+    "src": "/assets/decorations/btn_y2k_27.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 150,
+    "height": 157
+  },
+  {
+    "id": "btn_y2k_28",
+    "src": "/assets/decorations/btn_y2k_28.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "width": 156,
+    "height": 161
+  },
+  {
+    "id": "btn_fabric_1",
+    "src": "/assets/decorations/btn_fabric_1.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 148,
+    "height": 145
+  },
+  {
+    "id": "btn_fabric_2",
+    "src": "/assets/decorations/btn_fabric_2.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 145,
+    "height": 142
+  },
+  {
+    "id": "btn_fabric_3",
+    "src": "/assets/decorations/btn_fabric_3.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 147
+  },
+  {
+    "id": "btn_fabric_4",
+    "src": "/assets/decorations/btn_fabric_4.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 145,
+    "height": 146
+  },
+  {
+    "id": "btn_fabric_5",
+    "src": "/assets/decorations/btn_fabric_5.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 147
+  },
+  {
+    "id": "btn_fabric_6",
+    "src": "/assets/decorations/btn_fabric_6.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 130,
+    "height": 127
+  },
+  {
+    "id": "btn_fabric_7",
+    "src": "/assets/decorations/btn_fabric_7.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 147
+  },
+  {
+    "id": "btn_fabric_8",
+    "src": "/assets/decorations/btn_fabric_8.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 136
+  },
+  {
+    "id": "btn_fabric_9",
+    "src": "/assets/decorations/btn_fabric_9.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 142,
+    "height": 143
+  },
+  {
+    "id": "btn_fabric_10",
+    "src": "/assets/decorations/btn_fabric_10.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 142,
+    "height": 143
+  },
+  {
+    "id": "btn_fabric_11",
+    "src": "/assets/decorations/btn_fabric_11.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 143,
+    "height": 143
+  },
+  {
+    "id": "btn_fabric_12",
+    "src": "/assets/decorations/btn_fabric_12.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 135
+  },
+  {
+    "id": "btn_fabric_13",
+    "src": "/assets/decorations/btn_fabric_13.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 133,
+    "height": 137
+  },
+  {
+    "id": "btn_fabric_14",
+    "src": "/assets/decorations/btn_fabric_14.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 129,
+    "height": 146
+  },
+  {
+    "id": "btn_fabric_15",
+    "src": "/assets/decorations/btn_fabric_15.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 143
+  },
+  {
+    "id": "btn_fabric_16",
+    "src": "/assets/decorations/btn_fabric_16.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 149,
+    "height": 137
+  },
+  {
+    "id": "btn_fabric_17",
+    "src": "/assets/decorations/btn_fabric_17.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 142
+  },
+  {
+    "id": "btn_fabric_18",
+    "src": "/assets/decorations/btn_fabric_18.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 133,
+    "height": 133
+  },
+  {
+    "id": "btn_fabric_19",
+    "src": "/assets/decorations/btn_fabric_19.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 141
+  },
+  {
+    "id": "btn_fabric_20",
+    "src": "/assets/decorations/btn_fabric_20.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 136
+  },
+  {
+    "id": "btn_fabric_21",
+    "src": "/assets/decorations/btn_fabric_21.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 143,
+    "height": 138
+  },
+  {
+    "id": "btn_fabric_22",
+    "src": "/assets/decorations/btn_fabric_22.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 129,
+    "height": 142
+  },
+  {
+    "id": "btn_fabric_23",
+    "src": "/assets/decorations/btn_fabric_23.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 132
+  },
+  {
+    "id": "btn_fabric_24",
+    "src": "/assets/decorations/btn_fabric_24.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 138
+  },
+  {
+    "id": "btn_fabric_25",
+    "src": "/assets/decorations/btn_fabric_25.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 144,
+    "height": 139
+  },
+  {
+    "id": "btn_fabric_26",
+    "src": "/assets/decorations/btn_fabric_26.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_27",
+    "src": "/assets/decorations/btn_fabric_27.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 141
+  },
+  {
+    "id": "btn_fabric_28",
+    "src": "/assets/decorations/btn_fabric_28.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 137,
+    "height": 142
+  },
+  {
+    "id": "btn_fabric_29",
+    "src": "/assets/decorations/btn_fabric_29.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 140
+  },
+  {
+    "id": "btn_fabric_30",
+    "src": "/assets/decorations/btn_fabric_30.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 129,
+    "height": 141
+  },
+  {
+    "id": "btn_fabric_31",
+    "src": "/assets/decorations/btn_fabric_31.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 137
+  },
+  {
+    "id": "btn_fabric_32",
+    "src": "/assets/decorations/btn_fabric_32.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 139,
+    "height": 137
+  },
+  {
+    "id": "btn_fabric_33",
+    "src": "/assets/decorations/btn_fabric_33.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 148,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_34",
+    "src": "/assets/decorations/btn_fabric_34.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 143,
+    "height": 137
+  },
+  {
+    "id": "btn_fabric_35",
+    "src": "/assets/decorations/btn_fabric_35.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_36",
+    "src": "/assets/decorations/btn_fabric_36.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 130
+  },
+  {
+    "id": "btn_fabric_37",
+    "src": "/assets/decorations/btn_fabric_37.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 143,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_38",
+    "src": "/assets/decorations/btn_fabric_38.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 129,
+    "height": 139
+  },
+  {
+    "id": "btn_fabric_39",
+    "src": "/assets/decorations/btn_fabric_39.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 139
+  },
+  {
+    "id": "btn_fabric_40",
+    "src": "/assets/decorations/btn_fabric_40.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 143
+  },
+  {
+    "id": "btn_fabric_41",
+    "src": "/assets/decorations/btn_fabric_41.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 134
+  },
+  {
+    "id": "btn_fabric_42",
+    "src": "/assets/decorations/btn_fabric_42.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 135,
+    "height": 137
+  },
+  {
+    "id": "btn_fabric_43",
+    "src": "/assets/decorations/btn_fabric_43.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 127
+  },
+  {
+    "id": "btn_fabric_44",
+    "src": "/assets/decorations/btn_fabric_44.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 143
+  },
+  {
+    "id": "btn_fabric_45",
+    "src": "/assets/decorations/btn_fabric_45.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_46",
+    "src": "/assets/decorations/btn_fabric_46.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 126,
+    "height": 135
+  },
+  {
+    "id": "btn_fabric_47",
+    "src": "/assets/decorations/btn_fabric_47.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 135
+  },
+  {
+    "id": "btn_fabric_48",
+    "src": "/assets/decorations/btn_fabric_48.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_49",
+    "src": "/assets/decorations/btn_fabric_49.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 144,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_50",
+    "src": "/assets/decorations/btn_fabric_50.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 143,
+    "height": 134
+  },
+  {
+    "id": "btn_fabric_51",
+    "src": "/assets/decorations/btn_fabric_51.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 139
+  },
+  {
+    "id": "btn_fabric_52",
+    "src": "/assets/decorations/btn_fabric_52.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 145,
+    "height": 141
+  },
+  {
+    "id": "btn_fabric_53",
+    "src": "/assets/decorations/btn_fabric_53.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 138
+  },
+  {
+    "id": "btn_fabric_54",
+    "src": "/assets/decorations/btn_fabric_54.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 120,
+    "height": 136
+  },
+  {
+    "id": "btn_fabric_55",
+    "src": "/assets/decorations/btn_fabric_55.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 144
+  },
+  {
+    "id": "btn_fabric_56",
+    "src": "/assets/decorations/btn_fabric_56.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 137,
+    "height": 136
+  },
+  {
+    "id": "btn_fabric_57",
+    "src": "/assets/decorations/btn_fabric_57.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 135
+  },
+  {
+    "id": "btn_fabric_58",
+    "src": "/assets/decorations/btn_fabric_58.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 134,
+    "height": 134
+  },
+  {
+    "id": "btn_fabric_59",
+    "src": "/assets/decorations/btn_fabric_59.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 132,
+    "height": 131
+  },
+  {
+    "id": "btn_fabric_60",
+    "src": "/assets/decorations/btn_fabric_60.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 137,
+    "height": 140
+  },
+  {
+    "id": "btn_fabric_61",
+    "src": "/assets/decorations/btn_fabric_61.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 146,
+    "height": 138
+  },
+  {
+    "id": "btn_fabric_62",
+    "src": "/assets/decorations/btn_fabric_62.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 130,
+    "height": 139
+  },
+  {
+    "id": "btn_fabric_63",
+    "src": "/assets/decorations/btn_fabric_63.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 133,
+    "height": 139
+  },
+  {
+    "id": "btn_fabric_64",
+    "src": "/assets/decorations/btn_fabric_64.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 134,
+    "height": 133
+  },
+  {
+    "id": "btn_fabric_65",
+    "src": "/assets/decorations/btn_fabric_65.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 139,
+    "height": 140
+  },
+  {
+    "id": "btn_fabric_66",
+    "src": "/assets/decorations/btn_fabric_66.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 140,
+    "height": 145
+  },
+  {
+    "id": "btn_fabric_67",
+    "src": "/assets/decorations/btn_fabric_67.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 135,
+    "height": 136
+  },
+  {
+    "id": "btn_fabric_68",
+    "src": "/assets/decorations/btn_fabric_68.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 141,
+    "height": 134
+  },
+  {
+    "id": "btn_fabric_69",
+    "src": "/assets/decorations/btn_fabric_69.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 136,
+    "height": 139
+  },
+  {
+    "id": "btn_fabric_70",
+    "src": "/assets/decorations/btn_fabric_70.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 130,
+    "height": 142
+  },
+  {
+    "id": "btn_fabric_71",
+    "src": "/assets/decorations/btn_fabric_71.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 147,
+    "height": 135
+  },
+  {
+    "id": "btn_fabric_72",
+    "src": "/assets/decorations/btn_fabric_72.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "width": 127,
+    "height": 141
+  },
+  {
+    "id": "btn_wood_1",
+    "src": "/assets/decorations/btn_wood_1.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 156,
+    "height": 144
+  },
+  {
+    "id": "btn_wood_2",
+    "src": "/assets/decorations/btn_wood_2.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 140,
+    "height": 137
+  },
+  {
+    "id": "btn_wood_3",
+    "src": "/assets/decorations/btn_wood_3.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 147,
+    "height": 146
+  },
+  {
+    "id": "btn_wood_4",
+    "src": "/assets/decorations/btn_wood_4.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 142,
+    "height": 144
+  },
+  {
+    "id": "btn_wood_5",
+    "src": "/assets/decorations/btn_wood_5.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 145
+  },
+  {
+    "id": "btn_wood_6",
+    "src": "/assets/decorations/btn_wood_6.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 119,
+    "height": 145
+  },
+  {
+    "id": "btn_wood_7",
+    "src": "/assets/decorations/btn_wood_7.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 133,
+    "height": 141
+  },
+  {
+    "id": "btn_wood_8",
+    "src": "/assets/decorations/btn_wood_8.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 153,
+    "height": 137
+  },
+  {
+    "id": "btn_wood_9",
+    "src": "/assets/decorations/btn_wood_9.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 149,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_10",
+    "src": "/assets/decorations/btn_wood_10.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 143,
+    "height": 152
+  },
+  {
+    "id": "btn_wood_11",
+    "src": "/assets/decorations/btn_wood_11.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 147,
+    "height": 146
+  },
+  {
+    "id": "btn_wood_12",
+    "src": "/assets/decorations/btn_wood_12.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 147,
+    "height": 146
+  },
+  {
+    "id": "btn_wood_13",
+    "src": "/assets/decorations/btn_wood_13.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_14",
+    "src": "/assets/decorations/btn_wood_14.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 119,
+    "height": 152
+  },
+  {
+    "id": "btn_wood_15",
+    "src": "/assets/decorations/btn_wood_15.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 133,
+    "height": 152
+  },
+  {
+    "id": "btn_wood_16",
+    "src": "/assets/decorations/btn_wood_16.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 154,
+    "height": 152
+  },
+  {
+    "id": "btn_wood_17",
+    "src": "/assets/decorations/btn_wood_17.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 154,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_18",
+    "src": "/assets/decorations/btn_wood_18.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 143
+  },
+  {
+    "id": "btn_wood_19",
+    "src": "/assets/decorations/btn_wood_19.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 138,
+    "height": 144
+  },
+  {
+    "id": "btn_wood_20",
+    "src": "/assets/decorations/btn_wood_20.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 147,
+    "height": 150
+  },
+  {
+    "id": "btn_wood_21",
+    "src": "/assets/decorations/btn_wood_21.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 150
+  },
+  {
+    "id": "btn_wood_22",
+    "src": "/assets/decorations/btn_wood_22.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 119,
+    "height": 146
+  },
+  {
+    "id": "btn_wood_23",
+    "src": "/assets/decorations/btn_wood_23.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 133,
+    "height": 148
+  },
+  {
+    "id": "btn_wood_24",
+    "src": "/assets/decorations/btn_wood_24.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 152,
+    "height": 141
+  },
+  {
+    "id": "btn_wood_25",
+    "src": "/assets/decorations/btn_wood_25.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 154,
+    "height": 145
+  },
+  {
+    "id": "btn_wood_26",
+    "src": "/assets/decorations/btn_wood_26.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 131,
+    "height": 141
+  },
+  {
+    "id": "btn_wood_27",
+    "src": "/assets/decorations/btn_wood_27.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 151,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_28",
+    "src": "/assets/decorations/btn_wood_28.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 141,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_29",
+    "src": "/assets/decorations/btn_wood_29.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 136,
+    "height": 147
+  },
+  {
+    "id": "btn_wood_30",
+    "src": "/assets/decorations/btn_wood_30.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 119,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_31",
+    "src": "/assets/decorations/btn_wood_31.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 133,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_32",
+    "src": "/assets/decorations/btn_wood_32.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 147,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_33",
+    "src": "/assets/decorations/btn_wood_33.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 148,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_34",
+    "src": "/assets/decorations/btn_wood_34.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_35",
+    "src": "/assets/decorations/btn_wood_35.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 151,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_36",
+    "src": "/assets/decorations/btn_wood_36.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 147,
+    "height": 142
+  },
+  {
+    "id": "btn_wood_37",
+    "src": "/assets/decorations/btn_wood_37.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 138
+  },
+  {
+    "id": "btn_wood_38",
+    "src": "/assets/decorations/btn_wood_38.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 119,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_39",
+    "src": "/assets/decorations/btn_wood_39.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 133,
+    "height": 142
+  },
+  {
+    "id": "btn_wood_40",
+    "src": "/assets/decorations/btn_wood_40.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 151,
+    "height": 149
+  },
+  {
+    "id": "btn_wood_41",
+    "src": "/assets/decorations/btn_wood_41.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 154,
+    "height": 140
+  },
+  {
+    "id": "btn_wood_42",
+    "src": "/assets/decorations/btn_wood_42.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 147
+  },
+  {
+    "id": "btn_wood_43",
+    "src": "/assets/decorations/btn_wood_43.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 151,
+    "height": 147
+  },
+  {
+    "id": "btn_wood_44",
+    "src": "/assets/decorations/btn_wood_44.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 141,
+    "height": 137
+  },
+  {
+    "id": "btn_wood_45",
+    "src": "/assets/decorations/btn_wood_45.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 142,
+    "height": 110
+  },
+  {
+    "id": "btn_wood_46",
+    "src": "/assets/decorations/btn_wood_46.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 117,
+    "height": 142
+  },
+  {
+    "id": "btn_wood_47",
+    "src": "/assets/decorations/btn_wood_47.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 131,
+    "height": 134
+  },
+  {
+    "id": "btn_wood_48",
+    "src": "/assets/decorations/btn_wood_48.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 147
+  },
+  {
+    "id": "btn_wood_49",
+    "src": "/assets/decorations/btn_wood_49.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 146
+  },
+  {
+    "id": "btn_wood_50",
+    "src": "/assets/decorations/btn_wood_50.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 144,
+    "height": 146
+  },
+  {
+    "id": "btn_wood_51",
+    "src": "/assets/decorations/btn_wood_51.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 148,
+    "height": 146
+  },
+  {
+    "id": "btn_wood_52",
+    "src": "/assets/decorations/btn_wood_52.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 138,
+    "height": 147
+  },
+  {
+    "id": "btn_wood_53",
+    "src": "/assets/decorations/btn_wood_53.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 148
+  },
+  {
+    "id": "btn_wood_54",
+    "src": "/assets/decorations/btn_wood_54.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 119,
+    "height": 145
+  },
+  {
+    "id": "btn_wood_55",
+    "src": "/assets/decorations/btn_wood_55.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 133,
+    "height": 124
+  },
+  {
+    "id": "btn_wood_56",
+    "src": "/assets/decorations/btn_wood_56.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 153,
+    "height": 148
+  },
+  {
+    "id": "btn_wood_57",
+    "src": "/assets/decorations/btn_wood_57.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 151,
+    "height": 135
+  },
+  {
+    "id": "btn_wood_58",
+    "src": "/assets/decorations/btn_wood_58.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 140,
+    "height": 143
+  },
+  {
+    "id": "btn_wood_59",
+    "src": "/assets/decorations/btn_wood_59.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 144,
+    "height": 143
+  },
+  {
+    "id": "btn_wood_60",
+    "src": "/assets/decorations/btn_wood_60.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 141,
+    "height": 137
+  },
+  {
+    "id": "btn_wood_61",
+    "src": "/assets/decorations/btn_wood_61.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 131,
+    "height": 143
+  },
+  {
+    "id": "btn_wood_62",
+    "src": "/assets/decorations/btn_wood_62.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 113,
+    "height": 140
+  },
+  {
+    "id": "btn_wood_63",
+    "src": "/assets/decorations/btn_wood_63.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 133,
+    "height": 136
+  },
+  {
+    "id": "btn_wood_64",
+    "src": "/assets/decorations/btn_wood_64.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 153,
+    "height": 143
+  },
+  {
+    "id": "btn_wood_65",
+    "src": "/assets/decorations/btn_wood_65.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 154,
+    "height": 124
+  },
+  {
+    "id": "btn_wood_66",
+    "src": "/assets/decorations/btn_wood_66.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 139,
+    "height": 125
+  },
+  {
+    "id": "btn_wood_67",
+    "src": "/assets/decorations/btn_wood_67.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 134,
+    "height": 123
+  },
+  {
+    "id": "btn_wood_68",
+    "src": "/assets/decorations/btn_wood_68.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 141,
+    "height": 123
+  },
+  {
+    "id": "btn_wood_69",
+    "src": "/assets/decorations/btn_wood_69.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 146,
+    "height": 123
+  },
+  {
+    "id": "btn_wood_70",
+    "src": "/assets/decorations/btn_wood_70.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 119,
+    "height": 124
+  },
+  {
+    "id": "btn_wood_71",
+    "src": "/assets/decorations/btn_wood_71.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 124,
+    "height": 127
+  },
+  {
+    "id": "btn_wood_72",
+    "src": "/assets/decorations/btn_wood_72.png",
+    "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "width": 148,
+    "height": 127
+  }
+];
+
+export const CAMERA_ASSETS = [
+  {
+    "id": "camera_1",
+    "name": "Canon G7X (เงิน-ดำ)",
+    "src": "/assets/cameras/camera_1.png",
+    "width": 284,
+    "height": 169
+  },
+  {
+    "id": "camera_2",
+    "name": "Canon PowerShot (เงิน)",
+    "src": "/assets/cameras/camera_2.png",
+    "width": 288,
+    "height": 170
+  },
+  {
+    "id": "camera_3",
+    "name": "Canon G7X Flash (ดำ)",
+    "src": "/assets/cameras/camera_3.png",
+    "width": 269,
+    "height": 194
+  },
+  {
+    "id": "camera_4",
+    "name": "Canon Rangefinder (คลาสสิก)",
+    "src": "/assets/cameras/camera_4.png",
+    "width": 282,
+    "height": 187
+  },
+  {
+    "id": "camera_5",
+    "name": "Fujifilm Vintage (หนังน้ำตาล)",
+    "src": "/assets/cameras/camera_5.png",
+    "width": 307,
+    "height": 177
+  },
+  {
+    "id": "camera_6",
+    "name": "Sony Cyber-shot (เงิน)",
+    "src": "/assets/cameras/camera_6.png",
+    "width": 285,
+    "height": 174
+  },
+  {
+    "id": "camera_7",
+    "name": "Canon G-III QL (วินเทจ)",
+    "src": "/assets/cameras/camera_7.png",
+    "width": 294,
+    "height": 196
+  },
+  {
+    "id": "camera_8",
+    "name": "Kodak Ultra F9 (เขียว-ครีม)",
+    "src": "/assets/cameras/camera_8.png",
+    "width": 314,
+    "height": 182
+  },
+  {
+    "id": "camera_9",
+    "name": "Minolta Hi-Matic E (เรโทร)",
+    "src": "/assets/cameras/camera_9.png",
+    "width": 307,
+    "height": 200
+  },
+  {
+    "id": "camera_10",
+    "name": "Leader Camera (ครีม-ดำ)",
+    "src": "/assets/cameras/camera_10.png",
+    "width": 295,
+    "height": 218
+  },
+  {
+    "id": "camera_11",
+    "name": "Instax Mini 40 (ดำคลาสสิก)",
+    "src": "/assets/cameras/camera_11.png",
+    "width": 265,
+    "height": 302
+  },
+  {
+    "id": "camera_12",
+    "name": "Instax Mini (เบจมินิมอล)",
+    "src": "/assets/cameras/camera_12.png",
+    "width": 309,
+    "height": 318
+  },
+  {
+    "id": "camera_13",
+    "name": "Instax Mini 12 (ชมพูพาสเทล)",
+    "src": "/assets/cameras/camera_13.png",
+    "width": 271,
+    "height": 320
+  },
+  {
+    "id": "camera_14",
+    "name": "Instax Mini 11 (ม่วงลาเวนเดอร์)",
+    "src": "/assets/cameras/camera_14.png",
+    "width": 290,
+    "height": 327
+  },
+  {
+    "id": "camera_15",
+    "name": "Instax Mini 8 (ฟ้าพาสเทล)",
+    "src": "/assets/cameras/camera_15.png",
+    "width": 321,
+    "height": 338
+  },
+  {
+    "id": "camera_16",
+    "name": "Instax Mini 8 (ขาวบริสุทธิ์)",
+    "src": "/assets/cameras/camera_16.png",
+    "width": 321,
+    "height": 337
+  }
+];
+
+export const TAPE_ASSETS = [
+  {
+    "id": "tape_1",
+    "name": "Cream Minimal",
+    "src": "/assets/tapes/tape_1.png",
+    "width": 430,
+    "height": 283
+  },
+  {
+    "id": "tape_2",
+    "name": "Neo-Tec C45",
+    "src": "/assets/tapes/tape_2.png",
+    "width": 423,
+    "height": 273
+  },
+  {
+    "id": "tape_3",
+    "name": "Emerald Retro DX90",
+    "src": "/assets/tapes/tape_3.png",
+    "width": 428,
+    "height": 276
+  },
+  {
+    "id": "tape_4",
+    "name": "Side 60 Pink-Black",
+    "src": "/assets/tapes/tape_4.png",
+    "width": 442,
+    "height": 284
+  },
+  {
+    "id": "tape_5",
+    "name": "Aqua Pastel Type I",
+    "src": "/assets/tapes/tape_5.png",
+    "width": 445,
+    "height": 290
+  },
+  {
+    "id": "tape_6",
+    "name": "Compact Warm Cream",
+    "src": "/assets/tapes/tape_6.png",
+    "width": 427,
+    "height": 271
+  },
+  {
+    "id": "tape_7",
+    "name": "Hi-Fi Neon Pink",
+    "src": "/assets/tapes/tape_7.png",
+    "width": 432,
+    "height": 276
+  },
+  {
+    "id": "tape_8",
+    "name": "Orange Sound Track",
+    "src": "/assets/tapes/tape_8.png",
+    "width": 448,
+    "height": 287
+  },
+  {
+    "id": "tape_9",
+    "name": "Mint Green K60",
+    "src": "/assets/tapes/tape_9.png",
+    "width": 431,
+    "height": 274
   }
 ];

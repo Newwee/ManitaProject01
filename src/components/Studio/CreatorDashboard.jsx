@@ -37,11 +37,14 @@ import {
 import { PRESET_CATEGORIES, THEME_PRESETS, AVAILABLE_STICKERS, SCRATCH_COLORS, MUSIC_TRACKS } from '../../types/themePresets';
 import { FRAME_STYLES } from '../GiftExperience/Stage_Camera';
 import { compressImageFile } from '../../lib/imageCompressor';
-import { ENVELOPE_ASSETS, DECORATION_ASSETS } from '../../types/assetManifests';
+import { ENVELOPE_ASSETS, DECORATION_ASSETS, CAMERA_ASSETS, TAPE_ASSETS } from '../../types/assetManifests';
 import { useNotifications } from '../../context/NotificationContext';
 
 const DECORATION_CATEGORIES = [
-  { id: 'all', label: 'ทั้งหมด (146)' },
+  { id: 'all', label: 'ทั้งหมด (318)' },
+  { id: 'btn_y2k', label: '🖤 กระดุม Y2K ชมพู-ดำ', pattern: 'กระดุมของตกแต่ง_261128_1' },
+  { id: 'btn_fabric', label: '🧵 กระดุมผ้าลายสก๊อต', pattern: 'กระดุมของตกแต่ง_261128_2' },
+  { id: 'btn_wood', label: '🪵 กระดุมไม้ & วินเทจ', pattern: 'กระดุมของตกแต่ง_261128_3' },
   { id: 'letters', label: '🔤 อักษรวินเทจ A-Z', pattern: '_1_261122_1' },
   { id: 'symbols', label: '🔢 ตัวเลข & สัญลักษณ์', pattern: '_1_261122_2' },
   { id: 'ribbons', label: '🎀 ริบบิ้น & โบว์', pattern: '_1_261122_3' },
@@ -201,6 +204,61 @@ export default function CreatorDashboard({
               </div>
             );
           })}
+        </div>
+
+        <div className="pt-4 mt-4 border-t border-stone-200/70 dark:border-stone-700/70">
+          <label className="block text-xs font-bold text-stone-800 dark:text-stone-200 mb-1 flex items-center gap-1.5">
+            <span>📼</span>
+            <span>เลือกดีไซน์ตลับเทป / แผ่นเสียง (Cassette Tape Art)</span>
+          </label>
+          <p className="text-[11px] text-stone-500 dark:text-stone-400 mb-2.5">
+            เปลี่ยนรูปตลับเทปในเครื่องเล่นเพลง 3D และหน้าโน้ตเสียงบทสรุปได้ตามสไตล์ที่ชอบ
+          </p>
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+            <button
+              type="button"
+              onClick={() => onChangeConfig({ ...config, tapeModel: 'vinyl' })}
+              className={`p-2 rounded-2xl border-2 text-center transition flex flex-col items-center justify-between ${
+                (config.tapeModel || 'vinyl') === 'vinyl'
+                  ? 'border-rose-500 bg-rose-50/70 dark:bg-rose-950/30 ring-2 ring-rose-200 dark:ring-rose-800'
+                  : 'border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800/60 hover:border-stone-300'
+              }`}
+            >
+              <div className="w-12 h-10 flex items-center justify-center">
+                <div className="w-9 h-9 rounded-full bg-stone-900 border-2 border-stone-700 flex items-center justify-center relative">
+                  <div className="w-3 h-3 rounded-full bg-rose-400 border border-white" />
+                </div>
+              </div>
+              <span className="text-[10px] font-bold text-stone-700 dark:text-stone-200 truncate w-full mt-1">
+                แผ่นเสียงคลาสสิก
+              </span>
+            </button>
+            {TAPE_ASSETS.map((tape) => {
+              const isSelected = config.tapeModel === tape.id;
+              return (
+                <button
+                  key={tape.id}
+                  type="button"
+                  onClick={() => onChangeConfig({ ...config, tapeModel: tape.id })}
+                  className={`p-2 rounded-2xl border-2 text-center transition flex flex-col items-center justify-between ${
+                    isSelected
+                      ? 'border-rose-500 bg-rose-50/70 dark:bg-rose-950/30 ring-2 ring-rose-200 dark:ring-rose-800'
+                      : 'border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800/60 hover:border-stone-300'
+                  }`}
+                >
+                  <img
+                    src={tape.src}
+                    alt={tape.name}
+                    className="w-full h-10 object-contain pointer-events-none select-none"
+                    loading="lazy"
+                  />
+                  <span className="text-[10px] font-bold text-stone-700 dark:text-stone-200 truncate w-full mt-1">
+                    {tape.name}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
         </div>
       </div>
     );
@@ -1216,25 +1274,76 @@ export default function CreatorDashboard({
                         }}
                         className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-thin scrollbar-thumb-rose-200 dark:scrollbar-thumb-rose-800 cursor-grab active:cursor-grabbing select-none"
                       >
-                        {config.decorations.map((d, i) => (
+                        {config.decorations.map((d) => (
                           <div
                             key={d.id}
-                            className="relative w-10 h-10 rounded-xl bg-white dark:bg-stone-800 border border-rose-200 p-1 flex items-center justify-center shrink-0 group select-none"
+                            className="p-2 rounded-xl bg-white dark:bg-stone-800 border border-rose-200 dark:border-rose-900/50 flex flex-col items-center gap-1.5 shrink-0 select-none shadow-2xs"
                           >
-                            <img
-                              src={d.src}
-                              alt="Placed dec"
-                              draggable={false}
-                              onDragStart={(e) => e.preventDefault()}
-                              className="w-full h-full object-contain pointer-events-none select-none"
-                            />
-                            <button
-                              type="button"
-                              onClick={() => handleRemoveDecoration(d.id)}
-                              className="absolute -top-1 -right-1 w-4 h-4 bg-red-500 text-white rounded-full flex items-center justify-center text-[9px] shadow-xs"
-                            >
-                              ✕
-                            </button>
+                            <div className="relative w-11 h-11 flex items-center justify-center">
+                              <img
+                                src={d.src}
+                                alt="Placed dec"
+                                draggable={false}
+                                onDragStart={(e) => e.preventDefault()}
+                                style={{ transform: `rotate(${d.rotation || 0}deg)` }}
+                                className="w-full h-full object-contain pointer-events-none select-none transition-transform"
+                              />
+                              <button
+                                type="button"
+                                onClick={() => handleRemoveDecoration(d.id)}
+                                className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-red-500 text-white rounded-full flex items-center justify-center text-[9px] shadow-xs"
+                                title="ลบชิ้นนี้"
+                              >
+                                ✕
+                              </button>
+                            </div>
+                            <div className="flex items-center gap-1">
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  const next = config.decorations.map((item) =>
+                                    item.id === d.id
+                                      ? { ...item, scale: Math.max(0.4, +((item.scale || 1) - 0.15).toFixed(2)) }
+                                      : item
+                                  );
+                                  onChangeConfig({ ...config, decorations: next });
+                                }}
+                                className="w-5 h-5 rounded-md bg-stone-100 dark:bg-stone-700 text-stone-700 dark:text-stone-200 text-[10px] font-bold hover:bg-rose-100"
+                                title="ลดขนาด"
+                              >
+                                -
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  const next = config.decorations.map((item) =>
+                                    item.id === d.id
+                                      ? { ...item, scale: Math.min(3.2, +((item.scale || 1) + 0.15).toFixed(2)) }
+                                      : item
+                                  );
+                                  onChangeConfig({ ...config, decorations: next });
+                                }}
+                                className="w-5 h-5 rounded-md bg-stone-100 dark:bg-stone-700 text-stone-700 dark:text-stone-200 text-[10px] font-bold hover:bg-rose-100"
+                                title="เพิ่มขนาด"
+                              >
+                                +
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  const next = config.decorations.map((item) =>
+                                    item.id === d.id
+                                      ? { ...item, rotation: ((item.rotation || 0) + 15) % 360 }
+                                      : item
+                                  );
+                                  onChangeConfig({ ...config, decorations: next });
+                                }}
+                                className="w-5 h-5 rounded-md bg-stone-100 dark:bg-stone-700 text-stone-700 dark:text-stone-200 text-[10px] font-bold hover:bg-rose-100"
+                                title="หมุน 15 องศา"
+                              >
+                                ↻
+                              </button>
+                            </div>
                           </div>
                         ))}
                       </div>
@@ -1487,8 +1596,63 @@ export default function CreatorDashboard({
                     </div>
                   </div>
                 ) : (
-                  <div className="pt-2 space-y-3">
+                  <div className="pt-2 space-y-5">
                     <div>
+                      <label className="block text-xs font-bold text-stone-700 dark:text-stone-300 mb-1">
+                        เลือกรูปแบบตัวกล้องถ่ายรูป (Camera Body Style - 17 แบบ):
+                      </label>
+                      <p className="text-[11px] text-stone-500 dark:text-stone-400 mb-3">
+                        เปลี่ยนกล้องโพลารอยด์หรือกล้องดิจิทัลวินเทจที่จะแสดงในด่านกดชัตเตอร์
+                      </p>
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 max-h-72 overflow-y-auto p-1">
+                        <div
+                          onClick={() => onChangeConfig({ ...config, cameraModel: 'classic' })}
+                          className={`p-2.5 rounded-2xl border-2 cursor-pointer transition text-center flex flex-col items-center justify-between ${
+                            (config.cameraModel || 'classic') === 'classic'
+                              ? 'border-rose-500 bg-rose-50/50 dark:bg-rose-950/20 shadow-sm ring-2 ring-rose-200 dark:ring-rose-800'
+                              : 'border-stone-200 dark:border-stone-700 hover:border-stone-300 bg-stone-50/50 dark:bg-stone-800/40'
+                          }`}
+                        >
+                          <div className="w-full h-16 flex items-center justify-center">
+                            <div className="w-16 h-12 rounded-xl bg-white border-2 border-stone-300 shadow-xs flex items-center justify-around px-1.5">
+                              <div className="w-7 h-7 rounded-full bg-stone-800 border-2 border-stone-500" />
+                              <div className="w-3 h-3 rounded-full bg-rose-500" />
+                            </div>
+                          </div>
+                          <span className="text-[11px] font-bold text-stone-800 dark:text-stone-200 truncate w-full mt-1">
+                            คลาสสิก (ดั้งเดิม)
+                          </span>
+                        </div>
+                        {CAMERA_ASSETS.map((cam) => {
+                          const isSelected = config.cameraModel === cam.id;
+                          return (
+                            <div
+                              key={cam.id}
+                              onClick={() => onChangeConfig({ ...config, cameraModel: cam.id })}
+                              className={`p-2.5 rounded-2xl border-2 cursor-pointer transition text-center flex flex-col items-center justify-between ${
+                                isSelected
+                                  ? 'border-rose-500 bg-rose-50/50 dark:bg-rose-950/20 shadow-sm ring-2 ring-rose-200 dark:ring-rose-800'
+                                  : 'border-stone-200 dark:border-stone-700 hover:border-stone-300 bg-stone-50/50 dark:bg-stone-800/40'
+                              }`}
+                            >
+                              <div className="w-full h-16 flex items-center justify-center">
+                                <img
+                                  src={cam.src}
+                                  alt={cam.name}
+                                  className="max-w-full max-h-14 object-contain drop-shadow-xs pointer-events-none select-none"
+                                  loading="lazy"
+                                />
+                              </div>
+                              <span className="text-[11px] font-bold text-stone-800 dark:text-stone-200 truncate w-full mt-1">
+                                {cam.name}
+                              </span>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    </div>
+
+                    <div className="pt-3 border-t border-stone-200 dark:border-stone-700">
                       <label className="block text-xs font-bold text-stone-700 dark:text-stone-300 mb-1">
                         เลือกรูปทรงกรอบรูป (Frame Shape Styles):
                       </label>
@@ -2802,9 +2966,11 @@ export default function CreatorDashboard({
                     placeholder='เช่น "ขอบคุณที่เข้ามาเป็นความสุขของเรานะ ♡"'
                   />
                   <p className="text-[10px] text-stone-400">
-                    * ข้อความนี้จะแสดงข้างแผ่นเสียงไวนิลหมุนได้ในหน้าสุดท้าย
+                    * ข้อความนี้จะแสดงข้างแผ่นเสียงหรือตลับเทปในหน้าสุดท้าย
                   </p>
                 </div>
+
+                {renderMusicSelector()}
               </div>
             )}
           </div>

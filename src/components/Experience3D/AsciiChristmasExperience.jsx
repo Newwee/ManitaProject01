@@ -12,6 +12,7 @@ export default function AsciiChristmasExperience({
   ornamentNotes = [],
   customCharset = '',
   musicTrack = 'auto',
+  tapeModel = 'vinyl',
   isRecipient = false
 }) {
   const containerRef = useRef(null);
@@ -129,7 +130,7 @@ export default function AsciiChristmasExperience({
         <span>{isFullscreen ? 'ออกเต็มจอ' : 'เต็มจอ'}</span>
       </button>
 
-      <ChristmasMusicPlayer showUI={true} musicTrack={musicTrack} defaultTrack="we_wish" />
+      <ChristmasMusicPlayer showUI={true} musicTrack={musicTrack} defaultTrack="we_wish" tapeModel={tapeModel} />
     </div>
   );
 }

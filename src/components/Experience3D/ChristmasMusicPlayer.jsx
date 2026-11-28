@@ -4,6 +4,7 @@ import { HugeiconsIcon } from '@hugeicons/react';
 import { VolumeHighIcon, VolumeLowIcon } from '@hugeicons/core-free-icons';
 import ElasticSlider from '../UI/ElasticSlider';
 import { MUSIC_TRACKS } from '../../types/themePresets';
+import { TAPE_ASSETS } from '../../types/assetManifests';
 import { stopMusic, registerExternalAudioStop } from '../../lib/soundEngine';
 
 let globalChristmasAudio = null;
@@ -20,11 +21,12 @@ export function stopChristmasAudio() {
   }
 }
 
-export default function ChristmasMusicPlayer({ showUI = true, musicTrack = 'auto', defaultTrack = 'last_christmas' }) {
+export default function ChristmasMusicPlayer({ showUI = true, musicTrack = 'auto', defaultTrack = 'last_christmas', tapeModel = 'vinyl' }) {
   const effectiveId = !musicTrack || musicTrack === 'auto' ? defaultTrack : musicTrack;
   const resolvedTrack = effectiveId === 'none'
     ? null
     : (MUSIC_TRACKS.find((t) => t.id === effectiveId && t.src) || MUSIC_TRACKS.find((t) => t.id === defaultTrack));
+  const selectedTape = TAPE_ASSETS.find((t) => t.id === tapeModel || t.src === tapeModel);
   const [isOpen, setIsOpen] = useState(() => {
     if (typeof window !== 'undefined') {
       return window.innerWidth >= 768;
@@ -358,9 +360,11 @@ export default function ChristmasMusicPlayer({ showUI = true, musicTrack = 'auto
             className="w-16 h-16 sm:w-22 sm:h-22 rounded-2xl overflow-hidden shrink-0 shadow-lg border border-white/15 relative bg-stone-900 group cursor-grab active:cursor-grabbing touch-none"
           >
             <img
-              src="/assets/Background.jpg"
-              alt="Last Christmas"
-              className={`w-full h-full object-cover pointer-events-none transition duration-700 ${
+              src={selectedTape ? selectedTape.src : '/assets/Background.jpg'}
+              alt={selectedTape ? selectedTape.name : resolvedTrack.title}
+              className={`w-full h-full pointer-events-none transition duration-700 ${
+                selectedTape ? 'object-contain p-1.5 bg-stone-950/80' : 'object-cover'
+              } ${
                 isPlaying ? 'scale-105' : 'grayscale-[25%]'
               }`}
             />
