@@ -4,17 +4,23 @@ import { playSuccessFanfare } from '../../lib/soundEngine';
 import confetti from 'canvas-confetti';
 import GlareHover from '../UI/GlareHover';
 import { TAPE_ASSETS } from '../../types/assetManifests';
+import { MUSIC_TRACKS } from '../../types/themePresets';
 
 export default function Stage5_Finale({
   voiceCaption = '"ขอบคุณที่เข้ามาเป็นความสุขของเรานะ ♡"',
   photos = [],
   selectedSticker = '💖',
   tapeModel = 'vinyl',
+  selectedMusic = 'auto',
   coupons = [],
   isMusicPlaying = false,
   onToggleMusic
 }) {
   const customTape = TAPE_ASSETS.find((t) => t.id === tapeModel || t.src === tapeModel);
+  const trackInfo =
+    selectedMusic && selectedMusic !== 'auto' && selectedMusic !== 'none'
+      ? MUSIC_TRACKS.find((m) => m.id === selectedMusic)
+      : null;
   const hasPhotos = photos && photos.length > 0 && photos.some(p => p.url);
   const displayPhotos = hasPhotos ? photos : [];
 
@@ -49,25 +55,27 @@ export default function Stage5_Finale({
 
   return (
     <div className="flex-1 flex flex-col px-1 pb-4 overflow-y-auto space-y-4 select-none">
-      <div className="theme-card p-3 flex items-center gap-3 shadow-md">
+      <div className="theme-card p-3.5 flex items-center gap-3 shadow-md">
         {customTape ? (
           <button
             type="button"
             onClick={onToggleMusic}
-            className={`w-20 h-14 shrink-0 cursor-pointer relative transition flex items-center justify-center focus:outline-none ${
-              isMusicPlaying ? 'scale-105 drop-shadow-[0_0_8px_rgba(244,63,94,0.45)]' : 'hover:scale-105'
+            className={`w-28 h-20 shrink-0 cursor-pointer relative transition flex items-center justify-center rounded-xl bg-stone-900/5 p-1 focus:outline-none ${
+              isMusicPlaying ? 'scale-105 ring-2 ring-rose-400/60 shadow-md shadow-rose-200' : 'hover:scale-105'
             }`}
             title="แตะเพื่อเปิด/ปิดเสียงดนตรี"
           >
             <img
               src={customTape.src}
               alt={customTape.name}
-              className="w-full h-full object-contain drop-shadow-md pointer-events-none select-none"
+              className={`w-full h-full object-contain drop-shadow-md pointer-events-none select-none transition-transform ${
+                isMusicPlaying ? 'animate-pulse' : ''
+              }`}
             />
             {isMusicPlaying && (
-              <span className="absolute -top-1 -right-1 flex h-2.5 w-2.5">
+              <span className="absolute -top-1 -right-1 flex h-3 w-3">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-rose-500" />
+                <span className="relative inline-flex rounded-full h-3 w-3 bg-rose-500" />
               </span>
             )}
           </button>
@@ -85,18 +93,22 @@ export default function Stage5_Finale({
         )}
 
         <div className="flex-1 min-w-0">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-rose-500">
-              ♪ Voice & Melody Note
+          <div className="flex items-center justify-between gap-1">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-rose-500 truncate">
+              {trackInfo ? `♪ ${trackInfo.title}` : '♪ Voice & Melody Note'}
             </span>
             <button
               onClick={onToggleMusic}
-              className="text-[10px] font-bold underline text-stone-600 hover:text-stone-900"
+              className={`text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0 transition ${
+                isMusicPlaying
+                  ? 'bg-rose-500 text-white shadow-xs'
+                  : 'bg-stone-200/80 text-stone-700 hover:bg-stone-300'
+              }`}
             >
-              {isMusicPlaying ? 'หยุดเล่น' : 'แตะแผ่นเสียงเพื่อเล่น'}
+              {isMusicPlaying ? '⏸ หยุดเล่น' : customTape ? '▶ เล่นเทป' : '▶ เล่นเพลง'}
             </button>
           </div>
-          <p className="font-theme-display text-xs font-semibold truncate mt-0.5 text-stone-800">
+          <p className="font-theme-display text-xs font-semibold line-clamp-2 mt-1 text-stone-800">
             {voiceCaption}
           </p>
         </div>

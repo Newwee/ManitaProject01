@@ -118,6 +118,7 @@ function AppContent({ preferences, setPreferences }) {
     },
     cameraModel: 'classic',
     tapeModel: 'vinyl',
+    sealButtonModel: 'wax',
     selectedMusic: 'auto'
   });
 
@@ -358,6 +359,7 @@ function AppContent({ preferences, setPreferences }) {
           waxSealPos={config.waxSealPos}
           waxSealScale={config.waxSealScale}
           waxSealRotation={config.waxSealRotation}
+          sealButtonModel={config.sealButtonModel || 'wax'}
           badgeText={config.badgeText || 'วันครบรอบ ♡'}
           promptText={config.promptText || 'แตะที่ของขวัญเพื่อเปิดดูด่านต่อไป'}
           onChangeConfig={(updates) => {
@@ -436,6 +438,7 @@ function AppContent({ preferences, setPreferences }) {
           photos={config.photos}
           selectedSticker={config.selectedSticker}
           tapeModel={config.tapeModel || 'vinyl'}
+          selectedMusic={config.selectedMusic || 'auto'}
           coupons={config.coupons}
           isMusicPlaying={isMusicPlaying}
           onToggleMusic={handleToggleMusic}
@@ -743,7 +746,11 @@ function AppContent({ preferences, setPreferences }) {
               onResetExperience={handleResetExperience}
               onPrevStage={handlePrevStage}
               onSelectStage={(idx) => setCurrentStage(idx)}
-              decorations={config.decorations || []}
+              decorations={(config.decorations || []).filter((d) => !d.src?.includes('/btn_'))}
+              tapeModel={config.tapeModel || 'vinyl'}
+              selectedMusic={config.selectedMusic || 'auto'}
+              isMusicPlaying={isMusicPlaying}
+              onToggleMusic={handleToggleMusic}
               isEditable={false}
             >
               {renderPhoneStages()}
@@ -775,7 +782,11 @@ function AppContent({ preferences, setPreferences }) {
                     onResetExperience={handleResetExperience}
                     onPrevStage={handlePrevStage}
                     onSelectStage={(idx) => setCurrentStage(idx)}
-                    decorations={config.decorations || []}
+                    decorations={(config.decorations || []).filter((d) => !d.src?.includes('/btn_'))}
+                    tapeModel={config.tapeModel || 'vinyl'}
+                    selectedMusic={config.selectedMusic || 'auto'}
+                    isMusicPlaying={isMusicPlaying}
+                    onToggleMusic={handleToggleMusic}
                     onUpdateDecorations={(decs, flush = true) => {
                       setConfig((prev) => {
                         const updated = { ...prev, decorations: decs };
@@ -962,7 +973,11 @@ function AppContent({ preferences, setPreferences }) {
                     onResetExperience={handleResetExperience}
                     onPrevStage={handlePrevStage}
                     onSelectStage={(idx) => setCurrentStage(idx)}
-                    decorations={config.decorations || []}
+                    decorations={(config.decorations || []).filter((d) => !d.src?.includes('/btn_'))}
+                    tapeModel={config.tapeModel || 'vinyl'}
+                    selectedMusic={config.selectedMusic || 'auto'}
+                    isMusicPlaying={isMusicPlaying}
+                    onToggleMusic={handleToggleMusic}
                     onUpdateDecorations={(decs, flush = true) => {
                       setConfig((prev) => {
                         const updated = { ...prev, decorations: decs };

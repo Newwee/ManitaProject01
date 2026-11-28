@@ -10,16 +10,15 @@ import {
   Minus,
   RotateCw,
   Trash2,
-  Move
+  Move,
+  Play,
+  Pause
 } from 'lucide-react';
-import { THEME_PRESETS } from '../../types/themePresets';
-import { DECORATION_ASSETS } from '../../types/assetManifests';
+import { THEME_PRESETS, MUSIC_TRACKS } from '../../types/themePresets';
+import { DECORATION_ASSETS, TAPE_ASSETS } from '../../types/assetManifests';
 
 const DECORATION_CATEGORIES = [
-  { id: 'all', label: 'ทั้งหมด (318)' },
-  { id: 'btn_y2k', label: '🖤 กระดุม Y2K ชมพู-ดำ', pattern: 'กระดุมของตกแต่ง_261128_1' },
-  { id: 'btn_fabric', label: '🧵 กระดุมผ้าลายสก๊อต', pattern: 'กระดุมของตกแต่ง_261128_2' },
-  { id: 'btn_wood', label: '🪵 กระดุมไม้ & วินเทจ', pattern: 'กระดุมของตกแต่ง_261128_3' },
+  { id: 'all', label: 'ทั้งหมด (146)' },
   { id: 'letters', label: '🔤 อักษรวินเทจ A-Z', pattern: '_1_261122_1' },
   { id: 'symbols', label: '🔢 ตัวเลข & สัญลักษณ์', pattern: '_1_261122_2' },
   { id: 'ribbons', label: '🎀 ริบบิ้น & โบว์', pattern: '_1_261122_3' },
@@ -42,9 +41,20 @@ export default function PhoneFrame({
   decorations = [],
   onUpdateDecorations,
   onAddDecoration,
+  tapeModel = 'vinyl',
+  selectedMusic = 'auto',
+  isMusicPlaying = false,
+  onToggleMusic,
   isEditable = false,
   children
 }) {
+  const activeTape = TAPE_ASSETS.find((t) => t.id === tapeModel || t.src === tapeModel);
+  const activeTrack =
+    selectedMusic && selectedMusic !== 'auto' && selectedMusic !== 'none'
+      ? MUSIC_TRACKS.find((m) => m.id === selectedMusic)
+      : theme === 'festive'
+      ? MUSIC_TRACKS.find((m) => m.id === 'last_christmas')
+      : null;
   const [timeStr, setTimeStr] = useState('12:00');
   const [selectedDecId, setSelectedDecId] = useState(null);
   const [isTransforming, setIsTransforming] = useState(false);
@@ -424,6 +434,44 @@ export default function PhoneFrame({
           )}
         </div>
       </div>
+
+      {activeTape && selectedMusic !== 'none' && (
+        <div
+          className={`px-5 pb-1 z-20 shrink-0 transition-opacity duration-200 ${
+            isTransforming ? 'opacity-20' : 'opacity-100'
+          }`}
+        >
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              if (onToggleMusic) onToggleMusic();
+            }}
+            className="w-full px-3 py-1.5 rounded-2xl bg-stone-900/80 hover:bg-stone-900 backdrop-blur-md border border-white/20 shadow-lg flex items-center justify-between gap-2.5 text-left transition active:scale-[0.98]"
+          >
+            <div className="flex items-center gap-2.5 min-w-0">
+              <img
+                src={activeTape.src}
+                alt={activeTape.name}
+                className={`w-10 h-7 object-contain shrink-0 drop-shadow-xs transition-transform ${
+                  isMusicPlaying ? 'animate-pulse scale-105' : ''
+                }`}
+              />
+              <div className="min-w-0">
+                <span className="text-[10px] font-bold text-rose-300 block truncate">
+                  {activeTrack ? activeTrack.title : activeTape.name}
+                </span>
+                <span className="text-[9px] text-white/70 block truncate">
+                  {isMusicPlaying ? 'กำลังเล่นเสียงเทป...' : 'แตะที่ตลับเทปเพื่อเปิดเพลง'}
+                </span>
+              </div>
+            </div>
+            <span className="w-7 h-7 rounded-full bg-rose-500 text-white flex items-center justify-center shrink-0 shadow-xs">
+              {isMusicPlaying ? <Pause className="w-3.5 h-3.5 fill-current" /> : <Play className="w-3.5 h-3.5 fill-current ml-0.5" />}
+            </span>
+          </button>
+        </div>
+      )}
 
       {/* Active Stage Body (Keypad, Envelope, Chat) - Dims & disables pointer events during active transform */}
       <div

@@ -2318,11 +2318,15 @@ export const DECORATION_ASSETS = [
     "sourceFile": "LINE_ALBUM_221169_261122_5.jpg",
     "width": 242,
     "height": 184
-  },
+  }
+];
+
+export const SEAL_BUTTON_ASSETS = [
   {
     "id": "btn_y2k_1",
     "src": "/assets/decorations/btn_y2k_1.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 194,
     "height": 188
   },
@@ -2330,6 +2334,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_2",
     "src": "/assets/decorations/btn_y2k_2.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 171,
     "height": 178
   },
@@ -2337,6 +2342,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_3",
     "src": "/assets/decorations/btn_y2k_3.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 178,
     "height": 177
   },
@@ -2344,6 +2350,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_4",
     "src": "/assets/decorations/btn_y2k_4.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 178,
     "height": 180
   },
@@ -2351,6 +2358,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_5",
     "src": "/assets/decorations/btn_y2k_5.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 179,
     "height": 171
   },
@@ -2358,6 +2366,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_6",
     "src": "/assets/decorations/btn_y2k_6.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 174,
     "height": 220
   },
@@ -2365,6 +2374,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_7",
     "src": "/assets/decorations/btn_y2k_7.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 173,
     "height": 167
   },
@@ -2372,6 +2382,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_8",
     "src": "/assets/decorations/btn_y2k_8.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 180,
     "height": 220
   },
@@ -2379,6 +2390,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_9",
     "src": "/assets/decorations/btn_y2k_9.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 166,
     "height": 219
   },
@@ -2386,6 +2398,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_10",
     "src": "/assets/decorations/btn_y2k_10.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 164,
     "height": 219
   },
@@ -2393,6 +2406,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_11",
     "src": "/assets/decorations/btn_y2k_11.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 198,
     "height": 219
   },
@@ -2400,6 +2414,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_12",
     "src": "/assets/decorations/btn_y2k_12.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 169,
     "height": 219
   },
@@ -2407,6 +2422,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_13",
     "src": "/assets/decorations/btn_y2k_13.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 175,
     "height": 220
   },
@@ -2414,6 +2430,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_14",
     "src": "/assets/decorations/btn_y2k_14.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 168,
     "height": 220
   },
@@ -2421,6 +2438,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_15",
     "src": "/assets/decorations/btn_y2k_15.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 164,
     "height": 220
   },
@@ -2428,6 +2446,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_16",
     "src": "/assets/decorations/btn_y2k_16.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 164,
     "height": 220
   },
@@ -2435,6 +2454,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_17",
     "src": "/assets/decorations/btn_y2k_17.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 159,
     "height": 219
   },
@@ -2442,6 +2462,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_18",
     "src": "/assets/decorations/btn_y2k_18.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 159,
     "height": 219
   },
@@ -2449,6 +2470,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_19",
     "src": "/assets/decorations/btn_y2k_19.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 157,
     "height": 219
   },
@@ -2456,6 +2478,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_20",
     "src": "/assets/decorations/btn_y2k_20.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 167,
     "height": 219
   },
@@ -2463,6 +2486,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_21",
     "src": "/assets/decorations/btn_y2k_21.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 155,
     "height": 200
   },
@@ -2470,6 +2494,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_22",
     "src": "/assets/decorations/btn_y2k_22.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 153,
     "height": 200
   },
@@ -2477,6 +2502,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_23",
     "src": "/assets/decorations/btn_y2k_23.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 169,
     "height": 200
   },
@@ -2484,6 +2510,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_24",
     "src": "/assets/decorations/btn_y2k_24.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 145,
     "height": 199
   },
@@ -2491,6 +2518,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_25",
     "src": "/assets/decorations/btn_y2k_25.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 151,
     "height": 156
   },
@@ -2498,6 +2526,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_26",
     "src": "/assets/decorations/btn_y2k_26.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 157,
     "height": 162
   },
@@ -2505,6 +2534,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_27",
     "src": "/assets/decorations/btn_y2k_27.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 150,
     "height": 157
   },
@@ -2512,6 +2542,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_y2k_28",
     "src": "/assets/decorations/btn_y2k_28.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_1.jpg",
+    "category": "btn_y2k",
     "width": 156,
     "height": 161
   },
@@ -2519,6 +2550,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_1",
     "src": "/assets/decorations/btn_fabric_1.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 148,
     "height": 145
   },
@@ -2526,6 +2558,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_2",
     "src": "/assets/decorations/btn_fabric_2.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 145,
     "height": 142
   },
@@ -2533,6 +2566,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_3",
     "src": "/assets/decorations/btn_fabric_3.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 147
   },
@@ -2540,6 +2574,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_4",
     "src": "/assets/decorations/btn_fabric_4.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 145,
     "height": 146
   },
@@ -2547,6 +2582,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_5",
     "src": "/assets/decorations/btn_fabric_5.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 147
   },
@@ -2554,6 +2590,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_6",
     "src": "/assets/decorations/btn_fabric_6.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 130,
     "height": 127
   },
@@ -2561,6 +2598,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_7",
     "src": "/assets/decorations/btn_fabric_7.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 147
   },
@@ -2568,6 +2606,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_8",
     "src": "/assets/decorations/btn_fabric_8.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 136
   },
@@ -2575,6 +2614,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_9",
     "src": "/assets/decorations/btn_fabric_9.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 142,
     "height": 143
   },
@@ -2582,6 +2622,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_10",
     "src": "/assets/decorations/btn_fabric_10.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 142,
     "height": 143
   },
@@ -2589,6 +2630,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_11",
     "src": "/assets/decorations/btn_fabric_11.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 143,
     "height": 143
   },
@@ -2596,6 +2638,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_12",
     "src": "/assets/decorations/btn_fabric_12.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 135
   },
@@ -2603,6 +2646,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_13",
     "src": "/assets/decorations/btn_fabric_13.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 133,
     "height": 137
   },
@@ -2610,6 +2654,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_14",
     "src": "/assets/decorations/btn_fabric_14.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 129,
     "height": 146
   },
@@ -2617,6 +2662,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_15",
     "src": "/assets/decorations/btn_fabric_15.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 143
   },
@@ -2624,6 +2670,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_16",
     "src": "/assets/decorations/btn_fabric_16.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 149,
     "height": 137
   },
@@ -2631,6 +2678,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_17",
     "src": "/assets/decorations/btn_fabric_17.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 142
   },
@@ -2638,6 +2686,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_18",
     "src": "/assets/decorations/btn_fabric_18.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 133,
     "height": 133
   },
@@ -2645,6 +2694,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_19",
     "src": "/assets/decorations/btn_fabric_19.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 141
   },
@@ -2652,6 +2702,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_20",
     "src": "/assets/decorations/btn_fabric_20.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 136
   },
@@ -2659,6 +2710,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_21",
     "src": "/assets/decorations/btn_fabric_21.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 143,
     "height": 138
   },
@@ -2666,6 +2718,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_22",
     "src": "/assets/decorations/btn_fabric_22.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 129,
     "height": 142
   },
@@ -2673,6 +2726,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_23",
     "src": "/assets/decorations/btn_fabric_23.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 132
   },
@@ -2680,6 +2734,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_24",
     "src": "/assets/decorations/btn_fabric_24.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 138
   },
@@ -2687,6 +2742,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_25",
     "src": "/assets/decorations/btn_fabric_25.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 144,
     "height": 139
   },
@@ -2694,6 +2750,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_26",
     "src": "/assets/decorations/btn_fabric_26.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 144
   },
@@ -2701,6 +2758,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_27",
     "src": "/assets/decorations/btn_fabric_27.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 141
   },
@@ -2708,6 +2766,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_28",
     "src": "/assets/decorations/btn_fabric_28.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 137,
     "height": 142
   },
@@ -2715,6 +2774,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_29",
     "src": "/assets/decorations/btn_fabric_29.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 140
   },
@@ -2722,6 +2782,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_30",
     "src": "/assets/decorations/btn_fabric_30.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 129,
     "height": 141
   },
@@ -2729,6 +2790,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_31",
     "src": "/assets/decorations/btn_fabric_31.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 137
   },
@@ -2736,6 +2798,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_32",
     "src": "/assets/decorations/btn_fabric_32.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 139,
     "height": 137
   },
@@ -2743,6 +2806,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_33",
     "src": "/assets/decorations/btn_fabric_33.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 148,
     "height": 144
   },
@@ -2750,6 +2814,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_34",
     "src": "/assets/decorations/btn_fabric_34.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 143,
     "height": 137
   },
@@ -2757,6 +2822,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_35",
     "src": "/assets/decorations/btn_fabric_35.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 144
   },
@@ -2764,6 +2830,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_36",
     "src": "/assets/decorations/btn_fabric_36.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 130
   },
@@ -2771,6 +2838,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_37",
     "src": "/assets/decorations/btn_fabric_37.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 143,
     "height": 144
   },
@@ -2778,6 +2846,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_38",
     "src": "/assets/decorations/btn_fabric_38.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 129,
     "height": 139
   },
@@ -2785,6 +2854,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_39",
     "src": "/assets/decorations/btn_fabric_39.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 139
   },
@@ -2792,6 +2862,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_40",
     "src": "/assets/decorations/btn_fabric_40.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 143
   },
@@ -2799,6 +2870,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_41",
     "src": "/assets/decorations/btn_fabric_41.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 134
   },
@@ -2806,6 +2878,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_42",
     "src": "/assets/decorations/btn_fabric_42.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 135,
     "height": 137
   },
@@ -2813,6 +2886,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_43",
     "src": "/assets/decorations/btn_fabric_43.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 127
   },
@@ -2820,6 +2894,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_44",
     "src": "/assets/decorations/btn_fabric_44.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 143
   },
@@ -2827,6 +2902,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_45",
     "src": "/assets/decorations/btn_fabric_45.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 144
   },
@@ -2834,6 +2910,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_46",
     "src": "/assets/decorations/btn_fabric_46.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 126,
     "height": 135
   },
@@ -2841,6 +2918,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_47",
     "src": "/assets/decorations/btn_fabric_47.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 135
   },
@@ -2848,6 +2926,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_48",
     "src": "/assets/decorations/btn_fabric_48.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 144
   },
@@ -2855,6 +2934,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_49",
     "src": "/assets/decorations/btn_fabric_49.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 144,
     "height": 144
   },
@@ -2862,6 +2942,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_50",
     "src": "/assets/decorations/btn_fabric_50.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 143,
     "height": 134
   },
@@ -2869,6 +2950,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_51",
     "src": "/assets/decorations/btn_fabric_51.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 139
   },
@@ -2876,6 +2958,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_52",
     "src": "/assets/decorations/btn_fabric_52.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 145,
     "height": 141
   },
@@ -2883,6 +2966,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_53",
     "src": "/assets/decorations/btn_fabric_53.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 138
   },
@@ -2890,6 +2974,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_54",
     "src": "/assets/decorations/btn_fabric_54.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 120,
     "height": 136
   },
@@ -2897,6 +2982,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_55",
     "src": "/assets/decorations/btn_fabric_55.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 144
   },
@@ -2904,6 +2990,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_56",
     "src": "/assets/decorations/btn_fabric_56.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 137,
     "height": 136
   },
@@ -2911,6 +2998,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_57",
     "src": "/assets/decorations/btn_fabric_57.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 135
   },
@@ -2918,6 +3006,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_58",
     "src": "/assets/decorations/btn_fabric_58.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 134,
     "height": 134
   },
@@ -2925,6 +3014,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_59",
     "src": "/assets/decorations/btn_fabric_59.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 132,
     "height": 131
   },
@@ -2932,6 +3022,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_60",
     "src": "/assets/decorations/btn_fabric_60.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 137,
     "height": 140
   },
@@ -2939,6 +3030,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_61",
     "src": "/assets/decorations/btn_fabric_61.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 146,
     "height": 138
   },
@@ -2946,6 +3038,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_62",
     "src": "/assets/decorations/btn_fabric_62.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 130,
     "height": 139
   },
@@ -2953,6 +3046,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_63",
     "src": "/assets/decorations/btn_fabric_63.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 133,
     "height": 139
   },
@@ -2960,6 +3054,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_64",
     "src": "/assets/decorations/btn_fabric_64.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 134,
     "height": 133
   },
@@ -2967,6 +3062,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_65",
     "src": "/assets/decorations/btn_fabric_65.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 139,
     "height": 140
   },
@@ -2974,6 +3070,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_66",
     "src": "/assets/decorations/btn_fabric_66.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 140,
     "height": 145
   },
@@ -2981,6 +3078,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_67",
     "src": "/assets/decorations/btn_fabric_67.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 135,
     "height": 136
   },
@@ -2988,6 +3086,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_68",
     "src": "/assets/decorations/btn_fabric_68.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 141,
     "height": 134
   },
@@ -2995,6 +3094,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_69",
     "src": "/assets/decorations/btn_fabric_69.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 136,
     "height": 139
   },
@@ -3002,6 +3102,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_70",
     "src": "/assets/decorations/btn_fabric_70.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 130,
     "height": 142
   },
@@ -3009,6 +3110,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_71",
     "src": "/assets/decorations/btn_fabric_71.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 147,
     "height": 135
   },
@@ -3016,6 +3118,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_fabric_72",
     "src": "/assets/decorations/btn_fabric_72.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_2.jpg",
+    "category": "btn_fabric",
     "width": 127,
     "height": 141
   },
@@ -3023,6 +3126,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_1",
     "src": "/assets/decorations/btn_wood_1.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 156,
     "height": 144
   },
@@ -3030,6 +3134,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_2",
     "src": "/assets/decorations/btn_wood_2.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 140,
     "height": 137
   },
@@ -3037,6 +3142,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_3",
     "src": "/assets/decorations/btn_wood_3.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 147,
     "height": 146
   },
@@ -3044,6 +3150,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_4",
     "src": "/assets/decorations/btn_wood_4.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 142,
     "height": 144
   },
@@ -3051,6 +3158,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_5",
     "src": "/assets/decorations/btn_wood_5.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 145
   },
@@ -3058,6 +3166,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_6",
     "src": "/assets/decorations/btn_wood_6.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 119,
     "height": 145
   },
@@ -3065,6 +3174,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_7",
     "src": "/assets/decorations/btn_wood_7.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 133,
     "height": 141
   },
@@ -3072,6 +3182,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_8",
     "src": "/assets/decorations/btn_wood_8.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 153,
     "height": 137
   },
@@ -3079,6 +3190,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_9",
     "src": "/assets/decorations/btn_wood_9.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 149,
     "height": 149
   },
@@ -3086,6 +3198,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_10",
     "src": "/assets/decorations/btn_wood_10.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 143,
     "height": 152
   },
@@ -3093,6 +3206,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_11",
     "src": "/assets/decorations/btn_wood_11.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 147,
     "height": 146
   },
@@ -3100,6 +3214,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_12",
     "src": "/assets/decorations/btn_wood_12.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 147,
     "height": 146
   },
@@ -3107,6 +3222,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_13",
     "src": "/assets/decorations/btn_wood_13.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 149
   },
@@ -3114,6 +3230,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_14",
     "src": "/assets/decorations/btn_wood_14.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 119,
     "height": 152
   },
@@ -3121,6 +3238,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_15",
     "src": "/assets/decorations/btn_wood_15.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 133,
     "height": 152
   },
@@ -3128,6 +3246,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_16",
     "src": "/assets/decorations/btn_wood_16.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 154,
     "height": 152
   },
@@ -3135,6 +3254,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_17",
     "src": "/assets/decorations/btn_wood_17.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 154,
     "height": 149
   },
@@ -3142,6 +3262,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_18",
     "src": "/assets/decorations/btn_wood_18.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 143
   },
@@ -3149,6 +3270,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_19",
     "src": "/assets/decorations/btn_wood_19.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 138,
     "height": 144
   },
@@ -3156,6 +3278,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_20",
     "src": "/assets/decorations/btn_wood_20.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 147,
     "height": 150
   },
@@ -3163,6 +3286,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_21",
     "src": "/assets/decorations/btn_wood_21.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 150
   },
@@ -3170,6 +3294,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_22",
     "src": "/assets/decorations/btn_wood_22.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 119,
     "height": 146
   },
@@ -3177,6 +3302,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_23",
     "src": "/assets/decorations/btn_wood_23.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 133,
     "height": 148
   },
@@ -3184,6 +3310,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_24",
     "src": "/assets/decorations/btn_wood_24.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 152,
     "height": 141
   },
@@ -3191,6 +3318,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_25",
     "src": "/assets/decorations/btn_wood_25.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 154,
     "height": 145
   },
@@ -3198,6 +3326,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_26",
     "src": "/assets/decorations/btn_wood_26.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 131,
     "height": 141
   },
@@ -3205,6 +3334,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_27",
     "src": "/assets/decorations/btn_wood_27.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 151,
     "height": 149
   },
@@ -3212,6 +3342,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_28",
     "src": "/assets/decorations/btn_wood_28.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 141,
     "height": 149
   },
@@ -3219,6 +3350,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_29",
     "src": "/assets/decorations/btn_wood_29.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 136,
     "height": 147
   },
@@ -3226,6 +3358,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_30",
     "src": "/assets/decorations/btn_wood_30.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 119,
     "height": 149
   },
@@ -3233,6 +3366,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_31",
     "src": "/assets/decorations/btn_wood_31.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 133,
     "height": 149
   },
@@ -3240,6 +3374,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_32",
     "src": "/assets/decorations/btn_wood_32.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 147,
     "height": 149
   },
@@ -3247,6 +3382,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_33",
     "src": "/assets/decorations/btn_wood_33.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 148,
     "height": 149
   },
@@ -3254,6 +3390,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_34",
     "src": "/assets/decorations/btn_wood_34.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 149
   },
@@ -3261,6 +3398,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_35",
     "src": "/assets/decorations/btn_wood_35.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 151,
     "height": 149
   },
@@ -3268,6 +3406,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_36",
     "src": "/assets/decorations/btn_wood_36.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 147,
     "height": 142
   },
@@ -3275,6 +3414,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_37",
     "src": "/assets/decorations/btn_wood_37.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 138
   },
@@ -3282,6 +3422,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_38",
     "src": "/assets/decorations/btn_wood_38.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 119,
     "height": 149
   },
@@ -3289,6 +3430,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_39",
     "src": "/assets/decorations/btn_wood_39.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 133,
     "height": 142
   },
@@ -3296,6 +3438,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_40",
     "src": "/assets/decorations/btn_wood_40.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 151,
     "height": 149
   },
@@ -3303,6 +3446,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_41",
     "src": "/assets/decorations/btn_wood_41.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 154,
     "height": 140
   },
@@ -3310,6 +3454,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_42",
     "src": "/assets/decorations/btn_wood_42.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 147
   },
@@ -3317,6 +3462,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_43",
     "src": "/assets/decorations/btn_wood_43.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 151,
     "height": 147
   },
@@ -3324,6 +3470,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_44",
     "src": "/assets/decorations/btn_wood_44.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 141,
     "height": 137
   },
@@ -3331,6 +3478,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_45",
     "src": "/assets/decorations/btn_wood_45.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 142,
     "height": 110
   },
@@ -3338,6 +3486,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_46",
     "src": "/assets/decorations/btn_wood_46.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 117,
     "height": 142
   },
@@ -3345,6 +3494,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_47",
     "src": "/assets/decorations/btn_wood_47.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 131,
     "height": 134
   },
@@ -3352,6 +3502,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_48",
     "src": "/assets/decorations/btn_wood_48.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 147
   },
@@ -3359,6 +3510,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_49",
     "src": "/assets/decorations/btn_wood_49.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 146
   },
@@ -3366,6 +3518,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_50",
     "src": "/assets/decorations/btn_wood_50.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 144,
     "height": 146
   },
@@ -3373,6 +3526,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_51",
     "src": "/assets/decorations/btn_wood_51.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 148,
     "height": 146
   },
@@ -3380,6 +3534,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_52",
     "src": "/assets/decorations/btn_wood_52.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 138,
     "height": 147
   },
@@ -3387,6 +3542,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_53",
     "src": "/assets/decorations/btn_wood_53.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 148
   },
@@ -3394,6 +3550,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_54",
     "src": "/assets/decorations/btn_wood_54.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 119,
     "height": 145
   },
@@ -3401,6 +3558,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_55",
     "src": "/assets/decorations/btn_wood_55.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 133,
     "height": 124
   },
@@ -3408,6 +3566,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_56",
     "src": "/assets/decorations/btn_wood_56.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 153,
     "height": 148
   },
@@ -3415,6 +3574,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_57",
     "src": "/assets/decorations/btn_wood_57.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 151,
     "height": 135
   },
@@ -3422,6 +3582,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_58",
     "src": "/assets/decorations/btn_wood_58.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 140,
     "height": 143
   },
@@ -3429,6 +3590,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_59",
     "src": "/assets/decorations/btn_wood_59.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 144,
     "height": 143
   },
@@ -3436,6 +3598,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_60",
     "src": "/assets/decorations/btn_wood_60.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 141,
     "height": 137
   },
@@ -3443,6 +3606,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_61",
     "src": "/assets/decorations/btn_wood_61.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 131,
     "height": 143
   },
@@ -3450,6 +3614,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_62",
     "src": "/assets/decorations/btn_wood_62.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 113,
     "height": 140
   },
@@ -3457,6 +3622,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_63",
     "src": "/assets/decorations/btn_wood_63.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 133,
     "height": 136
   },
@@ -3464,6 +3630,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_64",
     "src": "/assets/decorations/btn_wood_64.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 153,
     "height": 143
   },
@@ -3471,6 +3638,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_65",
     "src": "/assets/decorations/btn_wood_65.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 154,
     "height": 124
   },
@@ -3478,6 +3646,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_66",
     "src": "/assets/decorations/btn_wood_66.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 139,
     "height": 125
   },
@@ -3485,6 +3654,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_67",
     "src": "/assets/decorations/btn_wood_67.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 134,
     "height": 123
   },
@@ -3492,6 +3662,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_68",
     "src": "/assets/decorations/btn_wood_68.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 141,
     "height": 123
   },
@@ -3499,6 +3670,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_69",
     "src": "/assets/decorations/btn_wood_69.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 146,
     "height": 123
   },
@@ -3506,6 +3678,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_70",
     "src": "/assets/decorations/btn_wood_70.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 119,
     "height": 124
   },
@@ -3513,6 +3686,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_71",
     "src": "/assets/decorations/btn_wood_71.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 124,
     "height": 127
   },
@@ -3520,6 +3694,7 @@ export const DECORATION_ASSETS = [
     "id": "btn_wood_72",
     "src": "/assets/decorations/btn_wood_72.png",
     "sourceFile": "LINE_ALBUM_กระดุมของตกแต่ง_261128_3.jpg",
+    "category": "btn_wood",
     "width": 148,
     "height": 127
   }

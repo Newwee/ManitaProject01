@@ -4,21 +4,20 @@ import { playChime } from '../../lib/soundEngine';
 import confetti from 'canvas-confetti';
 import BlurText from '../UI/BlurText';
 import GlareHover from '../UI/GlareHover';
+import { SEAL_BUTTON_ASSETS } from '../../types/assetManifests';
 
-/**
- * Interactive & Transformable Wax Seal Button
- * Supports dragging anywhere on the envelope, corner scale, rotation, and tap-to-open
- */
 function WaxSealButton({
   pos = { x: 50, y: 50 },
   scale = 1,
   rotation = 0,
+  sealButtonModel = 'wax',
   isOpen = false,
   isEditable = false,
   wrapperRef,
   onOpen,
   onChangeConfig
 }) {
+  const customSealBtn = SEAL_BUTTON_ASSETS.find((b) => b.id === sealButtonModel || b.src === sealButtonModel);
   const [isSelected, setIsSelected] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
   const [tempPos, setTempPos] = useState(null);
@@ -218,19 +217,30 @@ function WaxSealButton({
         isOpen ? 'scale-0 opacity-0 pointer-events-none' : ''
       } transition-transform duration-300`}
     >
-      {/* Wax Seal Circle Button */}
       <div
         onClick={(e) => e.stopPropagation()}
         onPointerDown={handleMovePointerDown}
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
         onPointerCancel={handlePointerUp}
-        className={`w-12 h-12 rounded-full bg-[#A8383B] border-4 border-[#8E2B2E] shadow-xl flex items-center justify-center text-white text-lg relative transition-all ${
+        className={`${
+          customSealBtn
+            ? 'w-14 h-14 rounded-2xl flex items-center justify-center relative transition-all'
+            : 'w-12 h-12 rounded-full bg-[#A8383B] border-4 border-[#8E2B2E] shadow-xl flex items-center justify-center text-white text-lg relative transition-all'
+        } ${
           isEditable ? 'cursor-grab active:cursor-grabbing' : 'cursor-pointer animate-pulse hover:scale-110'
         } ${isSelected && isEditable ? 'ring-2 ring-dashed ring-rose-400 shadow-[0_0_15px_rgba(244,63,94,0.5)]' : ''}`}
         title={isEditable ? 'คลิกลากเพื่อย้ายตำแหน่ง หรือแตะเพื่อปรับแต่ง/เปิดซอง' : 'แตะเพื่อเปิดซองจดหมาย'}
       >
-        <Heart className="w-5 h-5 fill-white text-white pointer-events-none" />
+        {customSealBtn ? (
+          <img
+            src={customSealBtn.src}
+            alt="Button Seal"
+            className="w-full h-full object-contain drop-shadow-xl pointer-events-none select-none"
+          />
+        ) : (
+          <Heart className="w-5 h-5 fill-white text-white pointer-events-none" />
+        )}
 
         {/* Transform Gizmo Handles when selected in Edit mode */}
         {isSelected && isEditable && (
@@ -332,6 +342,7 @@ export default function Stage0_Entry({
   waxSealPos = { x: 50, y: 50 },
   waxSealScale = 1,
   waxSealRotation = 0,
+  sealButtonModel = 'wax',
   badgeText = 'วันครบรอบ ♡',
   promptText = 'แตะที่ของขวัญเพื่อเปิดดูด่านต่อไป',
   onChangeConfig,
@@ -560,6 +571,7 @@ export default function Stage0_Entry({
               pos={waxSealPos}
               scale={waxSealScale}
               rotation={waxSealRotation}
+              sealButtonModel={sealButtonModel}
               isOpen={isOpen}
               isEditable={isEditable}
               wrapperRef={customEnvelopeWrapperRef}
@@ -624,6 +636,7 @@ export default function Stage0_Entry({
               pos={waxSealPos}
               scale={waxSealScale}
               rotation={waxSealRotation}
+              sealButtonModel={sealButtonModel}
               isOpen={isOpen}
               isEditable={isEditable}
               wrapperRef={scrapbookEnvelopeWrapperRef}

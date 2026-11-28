@@ -37,14 +37,11 @@ import {
 import { PRESET_CATEGORIES, THEME_PRESETS, AVAILABLE_STICKERS, SCRATCH_COLORS, MUSIC_TRACKS } from '../../types/themePresets';
 import { FRAME_STYLES } from '../GiftExperience/Stage_Camera';
 import { compressImageFile } from '../../lib/imageCompressor';
-import { ENVELOPE_ASSETS, DECORATION_ASSETS, CAMERA_ASSETS, TAPE_ASSETS } from '../../types/assetManifests';
+import { ENVELOPE_ASSETS, DECORATION_ASSETS, CAMERA_ASSETS, TAPE_ASSETS, SEAL_BUTTON_ASSETS } from '../../types/assetManifests';
 import { useNotifications } from '../../context/NotificationContext';
 
 const DECORATION_CATEGORIES = [
-  { id: 'all', label: 'ทั้งหมด (318)' },
-  { id: 'btn_y2k', label: '🖤 กระดุม Y2K ชมพู-ดำ', pattern: 'กระดุมของตกแต่ง_261128_1' },
-  { id: 'btn_fabric', label: '🧵 กระดุมผ้าลายสก๊อต', pattern: 'กระดุมของตกแต่ง_261128_2' },
-  { id: 'btn_wood', label: '🪵 กระดุมไม้ & วินเทจ', pattern: 'กระดุมของตกแต่ง_261128_3' },
+  { id: 'all', label: 'ทั้งหมด (146)' },
   { id: 'letters', label: '🔤 อักษรวินเทจ A-Z', pattern: '_1_261122_1' },
   { id: 'symbols', label: '🔢 ตัวเลข & สัญลักษณ์', pattern: '_1_261122_2' },
   { id: 'ribbons', label: '🎀 ริบบิ้น & โบว์', pattern: '_1_261122_3' },
@@ -207,13 +204,59 @@ export default function CreatorDashboard({
         </div>
 
         <div className="pt-4 mt-4 border-t border-stone-200/70 dark:border-stone-700/70">
-          <label className="block text-xs font-bold text-stone-800 dark:text-stone-200 mb-1 flex items-center gap-1.5">
-            <span>📼</span>
-            <span>เลือกดีไซน์ตลับเทป / แผ่นเสียง (Cassette Tape Art)</span>
-          </label>
-          <p className="text-[11px] text-stone-500 dark:text-stone-400 mb-2.5">
-            เปลี่ยนรูปตลับเทปในเครื่องเล่นเพลง 3D และหน้าโน้ตเสียงบทสรุปได้ตามสไตล์ที่ชอบ
-          </p>
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+            <div>
+              <label className="block text-xs font-bold text-stone-800 dark:text-stone-200 flex items-center gap-1.5">
+                <span>📼</span>
+                <span>เลือกดีไซน์ตลับเทปใส่เพลง (แสดงแถบเล่นเพลงในตัวอย่างทันที)</span>
+              </label>
+              <p className="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">
+                เลือกตลับเทปเพื่อโชว์แถบกดเล่นเพลงด้านบนมือถือทุกหน้า, หน้าบทสรุป (Stage 5) และเครื่องเล่น 3D
+              </p>
+            </div>
+            {(currentCategory === 'chat_scratch' || currentCategory === 'chat_camera') && (
+              <button
+                type="button"
+                onClick={() => setActiveTab('coupons')}
+                className="px-2.5 py-1 rounded-xl bg-rose-500 hover:bg-rose-600 text-white text-[11px] font-bold shrink-0 self-start transition"
+              >
+                ดูหน้าเทปเสียงบทสรุป ➔
+              </button>
+            )}
+          </div>
+
+          {config.tapeModel && config.tapeModel !== 'vinyl' && (() => {
+            const activeTapeObj = TAPE_ASSETS.find((t) => t.id === config.tapeModel);
+            const resolvedSong =
+              config.selectedMusic && config.selectedMusic !== 'auto' && config.selectedMusic !== 'none'
+                ? MUSIC_TRACKS.find((m) => m.id === config.selectedMusic)
+                : MUSIC_TRACKS.find((m) => m.id === 'last_christmas');
+            const isPrev = previewTrackId === (resolvedSong?.id || 'last_christmas');
+            return activeTapeObj ? (
+              <div className="mb-3 p-2.5 rounded-2xl bg-stone-900 text-white flex items-center justify-between gap-3 border border-rose-500/40 shadow-sm">
+                <div className="flex items-center gap-3 min-w-0">
+                  <img src={activeTapeObj.src} alt={activeTapeObj.name} className="w-14 h-9 object-contain shrink-0" />
+                  <div className="min-w-0">
+                    <span className="text-xs font-bold text-rose-300 block truncate">{activeTapeObj.name}</span>
+                    <span className="text-[10px] text-white/70 block truncate">
+                      เพลง: {config.selectedMusic === 'none' ? 'ปิดเสียง' : (resolvedSong?.title || 'เสียงตามธีม')}
+                    </span>
+                  </div>
+                </div>
+                {resolvedSong?.src && (
+                  <button
+                    type="button"
+                    onClick={() => handleTogglePreviewTrack(resolvedSong)}
+                    className="px-3 py-1.5 rounded-xl bg-rose-500 hover:bg-rose-600 text-white text-[11px] font-bold flex items-center gap-1 shrink-0 transition"
+                  >
+                    {isPrev ? <Square className="w-3 h-3 fill-current" /> : <Play className="w-3 h-3 fill-current" />}
+                    <span>{isPrev ? 'หยุด' : 'ลองฟังเทป'}</span>
+                  </button>
+                )}
+              </div>
+            ) : null;
+          })()}
+
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
             <button
               type="button"
@@ -239,7 +282,13 @@ export default function CreatorDashboard({
                 <button
                   key={tape.id}
                   type="button"
-                  onClick={() => onChangeConfig({ ...config, tapeModel: tape.id })}
+                  onClick={() =>
+                    onChangeConfig({
+                      ...config,
+                      tapeModel: tape.id,
+                      selectedMusic: config.selectedMusic === 'none' ? 'auto' : (config.selectedMusic || 'auto')
+                    })
+                  }
                   className={`p-2 rounded-2xl border-2 text-center transition flex flex-col items-center justify-between ${
                     isSelected
                       ? 'border-rose-500 bg-rose-50/70 dark:bg-rose-950/30 ring-2 ring-rose-200 dark:ring-rose-800'
@@ -270,6 +319,8 @@ export default function CreatorDashboard({
       onActiveTabChange(activeTab);
     }
   }, [activeTab, onActiveTabChange]);
+
+  const [sealButtonCategory, setSealButtonCategory] = useState('all');
 
   // Gallery Navigation & View Mode States
   const [decorCategory, setDecorCategory] = useState('all');
@@ -1242,10 +1293,10 @@ export default function CreatorDashboard({
                   )}
 
                   {/* Active Decorations Placed on Phone */}
-                  {(config.decorations && config.decorations.length > 0) && (
+                  {(config.decorations && config.decorations.filter((d) => !d.src?.includes('/btn_')).length > 0) && (
                     <div className="mt-3 p-3 rounded-2xl bg-rose-50/40 dark:bg-rose-950/20 border border-rose-200 dark:border-rose-900/40">
                       <div className="flex items-center justify-between text-xs font-bold text-rose-800 dark:text-rose-300 mb-2">
-                        <span>ของตกแต่งบนหน้าจอ ({config.decorations.length} ชิ้น)</span>
+                        <span>ของตกแต่งบนหน้าจอ ({config.decorations.filter((d) => !d.src?.includes('/btn_')).length} ชิ้น)</span>
                         <div className="flex items-center gap-2">
                           {onSwitchToPreview && (
                             <button
@@ -1274,7 +1325,7 @@ export default function CreatorDashboard({
                         }}
                         className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-thin scrollbar-thumb-rose-200 dark:scrollbar-thumb-rose-800 cursor-grab active:cursor-grabbing select-none"
                       >
-                        {config.decorations.map((d) => (
+                        {config.decorations.filter((d) => !d.src?.includes('/btn_')).map((d) => (
                           <div
                             key={d.id}
                             className="p-2 rounded-xl bg-white dark:bg-stone-800 border border-rose-200 dark:border-rose-900/50 flex flex-col items-center gap-1.5 shrink-0 select-none shadow-2xs"
@@ -2628,6 +2679,142 @@ export default function CreatorDashboard({
                       ))}
                     </div>
                   )}
+                </div>
+
+                <div className="pt-4 border-t border-stone-200 dark:border-stone-700 space-y-2.5">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                      <label className="block text-xs font-bold text-stone-700 dark:text-stone-300">
+                        🔘 ปุ่มกดเปิดซองจดหมาย / กระดุม (ใช้ได้ 1 ชิ้นแทนตราประทับหัวใจ)
+                      </label>
+                      <p className="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">
+                        เลือกกระดุมมาแทนตราประทับสีแดง — ผู้รับจะกดที่กระดุมนี้เพื่อเปิดซอง และลากย้าย-ย่อขยายได้บนซอง
+                      </p>
+                    </div>
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeConfig({
+                            ...config,
+                            waxSealScale: Math.max(0.5, +((config.waxSealScale || 1) - 0.15).toFixed(2))
+                          })
+                        }
+                        className="px-2 py-1 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-[11px] font-bold text-stone-700 dark:text-stone-200 hover:bg-rose-50"
+                        title="ย่อขนาดปุ่ม"
+                      >
+                        - ย่อ
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeConfig({
+                            ...config,
+                            waxSealScale: Math.min(2.5, +((config.waxSealScale || 1) + 0.15).toFixed(2))
+                          })
+                        }
+                        className="px-2 py-1 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-[11px] font-bold text-stone-700 dark:text-stone-200 hover:bg-rose-50"
+                        title="ขยายขนาดปุ่ม"
+                      >
+                        + ขยาย
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeConfig({
+                            ...config,
+                            waxSealRotation: ((config.waxSealRotation || 0) + 20) % 360
+                          })
+                        }
+                        className="px-2 py-1 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-[11px] font-bold text-stone-700 dark:text-stone-200 hover:bg-rose-50"
+                        title="หมุนองศา"
+                      >
+                        ↻ หมุน
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onChangeConfig({
+                            ...config,
+                            waxSealPos: { x: 50, y: 50 },
+                            waxSealScale: 1,
+                            waxSealRotation: 0
+                          })
+                        }
+                        className="px-2 py-1 rounded-lg bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-[11px] font-bold text-stone-700 dark:text-stone-200 hover:bg-rose-50"
+                      >
+                        กึ่งกลาง
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+                    {[
+                      { id: 'all', label: `ทั้งหมด (${SEAL_BUTTON_ASSETS.length})` },
+                      { id: 'btn_y2k', label: '🖤 Y2K ชมพู-ดำ' },
+                      { id: 'btn_fabric', label: '🧵 กระดุมผ้าลายสก๊อต' },
+                      { id: 'btn_wood', label: '🪵 กระดุมไม้ & วินเทจ' }
+                    ].map((cat) => (
+                      <button
+                        key={cat.id}
+                        type="button"
+                        onClick={() => setSealButtonCategory(cat.id)}
+                        className={`px-2.5 py-1 rounded-xl text-[11px] font-bold shrink-0 transition ${
+                          sealButtonCategory === cat.id
+                            ? 'bg-rose-500 text-white shadow-2xs'
+                            : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-400 hover:bg-stone-200 dark:hover:bg-stone-700'
+                        }`}
+                      >
+                        {cat.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  <div className="border border-stone-200 dark:border-stone-700 p-3 rounded-2xl bg-stone-50/50 dark:bg-stone-850 max-h-64 overflow-y-auto grid grid-cols-5 sm:grid-cols-8 gap-2">
+                    <button
+                      type="button"
+                      onClick={() => onChangeConfig({ ...config, sealButtonModel: 'wax' })}
+                      title="ตราประทับหัวใจ (ดั้งเดิม)"
+                      className={`w-full aspect-square rounded-xl border-2 p-1 flex flex-col items-center justify-center transition ${
+                        (config.sealButtonModel || 'wax') === 'wax'
+                          ? 'border-rose-500 bg-rose-50/80 dark:bg-rose-950/40 ring-2 ring-rose-300'
+                          : 'border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 hover:border-rose-300'
+                      }`}
+                    >
+                      <span className="w-7 h-7 rounded-full bg-[#A8383B] border-2 border-[#8E2B2E] flex items-center justify-center text-white text-xs shadow-xs">
+                        ♥
+                      </span>
+                      <span className="text-[9px] font-bold text-stone-600 dark:text-stone-300 mt-0.5 truncate w-full text-center">
+                        ดั้งเดิม
+                      </span>
+                    </button>
+
+                    {SEAL_BUTTON_ASSETS.filter(
+                      (b) => sealButtonCategory === 'all' || b.category === sealButtonCategory
+                    ).map((btn) => {
+                      const isSelected = config.sealButtonModel === btn.id;
+                      return (
+                        <button
+                          key={btn.id}
+                          type="button"
+                          onClick={() => onChangeConfig({ ...config, sealButtonModel: btn.id })}
+                          title="กดเพื่อใช้กระดุมนี้เปิดซองจดหมาย"
+                          className={`w-full aspect-square rounded-xl border-2 p-1 flex items-center justify-center transition ${
+                            isSelected
+                              ? 'border-rose-500 bg-rose-50/80 dark:bg-rose-950/40 ring-2 ring-rose-300 scale-105'
+                              : 'border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 hover:border-rose-300 hover:scale-105'
+                          }`}
+                        >
+                          <img
+                            src={btn.src}
+                            alt={btn.id}
+                            className="w-full h-full object-contain pointer-events-none select-none"
+                            loading="lazy"
+                          />
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
 
                 {/* Text Customization Inputs */}
