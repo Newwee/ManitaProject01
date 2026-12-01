@@ -17,6 +17,7 @@ import Aurora from './components/UI/Aurora';
 import SettingsModal from './components/Settings/SettingsModal';
 import NotificationCenter from './components/Notification/NotificationCenter';
 import ToastContainer from './components/Notification/ToastContainer';
+import WelcomeModal, { WELCOME_STORAGE_KEY } from './components/UI/WelcomeModal';
 import { NotificationProvider, useNotifications } from './context/NotificationContext';
 import { loadUserPreferences, saveUserPreferences, resetUserPreferences } from './lib/userPreferences';
 import { THEME_PRESETS, DEFAULT_QUIZZES } from './types/themePresets';
@@ -37,6 +38,7 @@ function AppContent({ preferences, setPreferences }) {
   const { unreadCount, notify } = useNotifications();
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
+  const [isWelcomeOpen, setIsWelcomeOpen] = useState(false);
 
   const initialPreset = THEME_PRESETS.scrapbook;
 
@@ -231,6 +233,11 @@ function AppContent({ preferences, setPreferences }) {
           setIsRecipientOnly(true);
           setAppMode('preview');
         } else {
+          try {
+            if (localStorage.getItem(WELCOME_STORAGE_KEY) !== 'true') {
+              setIsWelcomeOpen(true);
+            }
+          } catch {}
           const draft = loadLocalDraft();
           if (draft) {
             const cleanCfg = {
@@ -714,6 +721,7 @@ function AppContent({ preferences, setPreferences }) {
         onOpenShareModal={() => setIsShareModalOpen(true)}
         onOpenSettings={() => setIsSettingsOpen(true)}
         onOpenNotifications={() => setIsNotificationsOpen(true)}
+        onOpenWelcome={() => setIsWelcomeOpen(true)}
         unreadCount={unreadCount}
         preferences={preferences}
         themeKey={config.theme}
@@ -1025,6 +1033,11 @@ function AppContent({ preferences, setPreferences }) {
       <NotificationCenter
         isOpen={isNotificationsOpen}
         onClose={() => setIsNotificationsOpen(false)}
+      />
+
+      <WelcomeModal
+        isOpen={isWelcomeOpen && !isRecipientOnly}
+        onClose={() => setIsWelcomeOpen(false)}
       />
 
       <React.Suspense fallback={null}>

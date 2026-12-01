@@ -14,7 +14,8 @@ import {
   Columns2,
   Smartphone,
   Bell,
-  SlidersHorizontal
+  SlidersHorizontal,
+  HelpCircle
 } from 'lucide-react';
 import AboutModal from './UI/AboutModal';
 import StarBorder from './UI/StarBorder';
@@ -29,6 +30,7 @@ export default function Navbar({
   onOpenShareModal,
   onOpenSettings,
   onOpenNotifications,
+  onOpenWelcome,
   unreadCount = 0,
   preferences,
   themeKey,
@@ -177,6 +179,17 @@ export default function Navbar({
                   {unreadCount > 9 ? '9+' : unreadCount}
                 </span>
               )}
+            </button>
+          )}
+
+          {onOpenWelcome && !isRecipientOnly && (
+            <button
+              type="button"
+              onClick={onOpenWelcome}
+              title="คู่มือแนะนำการใช้งาน (Welcome Guide)"
+              className="w-8 h-8 rounded-full flex items-center justify-center bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-stone-700 transition"
+            >
+              <HelpCircle className="w-4 h-4" />
             </button>
           )}
 
